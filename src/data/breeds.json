@@ -1,0 +1,1574 @@
+[
+ {
+  "id": "labrador-retriever",
+  "name": "Labrador Retriever",
+  "groesse": "gross",
+  "fci": 122,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.1,
+   "ci": "13,0–13,1",
+   "studienname": "Labrador Retriever"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 2,
+   "haaren": 3,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Die Vorfahren stammen wie die des Neufundländers von der kanadischen Ostküste; namensgebend ist die Labrador-Halbinsel. Gezüchtet wurde die Rasse im 19. Jahrhundert in England, der Name „Labrador Retriever“ taucht zuerst 1870 auf.",
+  "aufgabe": "Jagdhelfer und Apportierhund; die Vorfahren halfen auch, abgetriebene Fische und Netze aus dem Meer zu holen.",
+  "charakter": "Gutmütig, freundlich, neugierig und sehr lernfähig.",
+  "mag": [
+   "Apportieren",
+   "Wasser",
+   "Lob und gemeinsame Aufgaben",
+   "Futter"
+  ],
+  "magNicht": [
+   "Langes Alleinsein",
+   "Langeweile"
+  ],
+  "pflege": "Kurzes, dichtes Fell: wöchentlich bürsten, im Fellwechsel öfter.",
+  "bewegung": "Viel Bewegung plus Kopfarbeit wie Apportieren oder Suchspiele.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie",
+   "Ellbogendysplasie"
+  ],
+  "quelle": {
+   "titel": "Labrador Retriever",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=268429843"
+  },
+  "bild": {
+   "author": "Djmirko (Bearbeitung); Urheber des Originals siehe Commons-Seite",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:YellowLabradorLooking_new.jpg"
+  }
+ },
+ {
+  "id": "golden-retriever",
+  "name": "Golden Retriever",
+  "groesse": "gross",
+  "fci": 111,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.2,
+   "ci": "13,1–13,2",
+   "studienname": "Golden Retriever"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 2,
+   "haaren": 4,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Gezüchtet Mitte des 19. Jahrhunderts in Schottland: Lord Tweedmouth verpaarte 1864 seinen gelben Retriever „Nous“ mit der Tweed-Water-Spaniel-Hündin „Belle“.",
+  "aufgabe": "Erlegte Wasservögel unbeschädigt apportieren.",
+  "charakter": "Freundlich, aufgeschlossen, aufmerksam und ausgeglichen.",
+  "mag": [
+   "Schwimmen",
+   "Apportieren",
+   "Nähe zur Familie"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Harte Erziehung"
+  ],
+  "pflege": "Mittellanges Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Ausgiebige Spaziergänge, Schwimmen und Suchspiele.",
+  "gesundheit": [
+   "Hüft- und Ellbogendysplasie",
+   "Epilepsie"
+  ],
+  "quelle": {
+   "titel": "Golden Retriever",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273083000"
+  },
+  "bild": {
+   "author": "Dirk Vorderstraße",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Carlos_(10581910556).jpg"
+  }
+ },
+ {
+  "id": "deutscher-schaeferhund",
+  "name": "Deutscher Schäferhund",
+  "groesse": "gross",
+  "fci": 166,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 11.3,
+   "ci": "11,3–11,4",
+   "studienname": "German Shepherd Dog"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 4,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 4,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Ende des 19. Jahrhunderts aus Hütehundschlägen vor allem aus Thüringen und Württemberg entstanden. Als Begründer gilt Max von Stephanitz.",
+  "aufgabe": "Herden hüten und bewachen; heute oft Dienst- und Rettungshund.",
+  "charakter": "Aufmerksam, arbeitsfreudig und wachsam.",
+  "mag": [
+   "Aufgaben und Training",
+   "Seine Bezugsperson",
+   "Suchen"
+  ],
+  "magNicht": [
+   "Unterforderung",
+   "Unklare Regeln"
+  ],
+  "pflege": "Regelmäßig bürsten; haart stark.",
+  "bewegung": "Täglich viel Bewegung und anspruchsvolle Beschäftigung.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie"
+  ],
+  "quelle": {
+   "titel": "Deutscher Schäferhund",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272868100"
+  },
+  "bild": {
+   "author": "gomagoti",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Adult_male_German_shepherd_dog_standing_at_the_beach.jpg"
+  }
+ },
+ {
+  "id": "beagle",
+  "name": "Beagle",
+  "groesse": "mittel",
+  "fci": 161,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 12.5,
+   "ci": "12,3–12,7",
+   "studienname": "Beagle"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 2,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 3,
+   "haaren": 3,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Ein englischer Jagdhund, als lauffreudiger Meutehund für die selbstständige Jagd auf Hasen und Kaninchen gezüchtet. Die Herkunft des Namens ist nicht eindeutig geklärt.",
+  "aufgabe": "In der Meute Hasen und Kaninchen jagen.",
+  "charakter": "Fröhlich, bewegungsfreudig, liebenswürdig; bei der Jagd zäh und zielstrebig.",
+  "mag": [
+   "Schnüffeln",
+   "Gesellschaft von Hunden und Menschen",
+   "Futter"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Ständige Leine ohne Schnüffelpausen"
+  ],
+  "pflege": "Kurzes Fell: wöchentlich bürsten, Ohren kontrollieren.",
+  "bewegung": "Viel Auslauf; Jagdtrieb beachten.",
+  "gesundheit": [
+   "Erbliche Ataxie"
+  ],
+  "quelle": {
+   "titel": "Beagle (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270749017"
+  },
+  "bild": {
+   "author": "Mrumru",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tess_%C5%81aciata_Sfora.jpg"
+  }
+ },
+ {
+  "id": "pudel",
+  "name": "Pudel",
+  "groesse": "mittel",
+  "fci": 172,
+  "land": "Frankreich (laut FCI)",
+  "lebenserwartung": {
+   "median": 14.0,
+   "ci": "13,8–14,1",
+   "studienname": "Poodle"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 5,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 4,
+   "haaren": 1,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Ursprünglich apportierende Jagdhunde für die Wasserjagd; der Name kommt von „puddeln“, im Wasser planschen. Die älteste Erwähnung soll von 1555 stammen.",
+  "aufgabe": "Bei der Wasserjagd apportieren.",
+  "charakter": "Lebhaft und überdurchschnittlich lernfähig.",
+  "mag": [
+   "Tricks lernen",
+   "Apportieren",
+   "Wasser"
+  ],
+  "magNicht": [
+   "Langeweile",
+   "Verfilztes Fell"
+  ],
+  "pflege": "Wolliges Fell täglich bürsten und regelmäßig scheren.",
+  "bewegung": "Aktiv; Hundesport passt gut.",
+  "gesundheit": [
+   "Hüftdysplasie",
+   "Patellaluxation",
+   "Katarakt",
+   "Netzhautschwund"
+  ],
+  "quelle": {
+   "titel": "Pudel",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269989307"
+  },
+  "bild": {
+   "author": "John Leslie from London, UK",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Standard_poodle_apricot.jpg"
+  }
+ },
+ {
+  "id": "dackel",
+  "name": "Dackel",
+  "groesse": "klein",
+  "fci": 148,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 13.2,
+   "ci": "13,0–13,5",
+   "studienname": "Dachshund"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Deutsche Jagdhunderasse in neun Varianten (drei Fellarten, drei Größen). Auch Teckel oder Dachshund genannt.",
+  "aufgabe": "Als Erdhund Fuchs und Dachs im Bau jagen.",
+  "charakter": "Sehr selbstbewusst und eigenständig.",
+  "mag": [
+   "Graben",
+   "Fährten verfolgen",
+   "Kuschelige Höhlen"
+  ],
+  "magNicht": [
+   "Treppen und hohe Sprünge (Rücken)",
+   "Bevormundung"
+  ],
+  "pflege": "Je nach Fellart wöchentliches Bürsten bis Trimmen.",
+  "bewegung": "Täglich lange Spaziergänge; Rücken schonen.",
+  "gesundheit": [
+   "Chondrodysplasie (Kurzbeinigkeit) mit Risiko für Bandscheibenschäden"
+  ],
+  "quelle": {
+   "titel": "Dackel",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273161296"
+  },
+  "bild": null
+ },
+ {
+  "id": "franzoesische-bulldogge",
+  "name": "Französische Bulldogge",
+  "groesse": "klein",
+  "fci": 101,
+  "land": "Frankreich",
+  "lebenserwartung": {
+   "median": 9.8,
+   "ci": "9,4–10,1",
+   "studienname": "French Bulldog"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Hergeleitet vom alten Typ der Englischen Bulldogge. Kleine Bulldoggen gelangten im 19. Jahrhundert unter anderem mit englischen Spitzenklöpplern nach Frankreich.",
+  "aufgabe": "Begleithund.",
+  "charakter": "Verspielt, anhänglich und menschenbezogen.",
+  "mag": [
+   "Kuscheln",
+   "Kurze Spiele"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Anstrengung und Atemstress"
+  ],
+  "pflege": "Fell einfach; Hautfalten sauber halten.",
+  "bewegung": "Moderat, bei Wärme schonen.",
+  "gesundheit": [
+   "Brachyzephalie (Kurzköpfigkeit) mit möglichen Atemproblemen"
+  ],
+  "quelle": {
+   "titel": "Französische Bulldogge",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=268946905"
+  },
+  "bild": null
+ },
+ {
+  "id": "chihuahua",
+  "name": "Chihuahua",
+  "groesse": "klein",
+  "fci": 218,
+  "land": "Mexiko",
+  "lebenserwartung": {
+   "median": 11.8,
+   "ci": "11,5–11,9",
+   "studienname": "Chihuahua"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Zur Abstammung gibt es mehrere Theorien, etwa die von den Techichi-Hunden im alten Mexiko; andere sehen den Ursprung auf Malta.",
+  "aufgabe": "Begleit- und Schoßhund.",
+  "charakter": "Lebhaft, wachsam und mutig.",
+  "mag": [
+   "Wärme",
+   "Nähe zur Bezugsperson"
+  ],
+  "magNicht": [
+   "Kälte",
+   "Grobes Anfassen"
+  ],
+  "pflege": "Kurz- oder Langhaar, wöchentlich bürsten.",
+  "bewegung": "Kleine Runden und Spiele reichen oft.",
+  "gesundheit": [
+   "Patellaluxation"
+  ],
+  "quelle": {
+   "titel": "Chihuahua (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=261648179"
+  },
+  "bild": null
+ },
+ {
+  "id": "border-collie",
+  "name": "Border Collie",
+  "groesse": "mittel",
+  "fci": 297,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.1,
+   "ci": "13,0–13,2",
+   "studienname": "Border Collie"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 1,
+   "wohnung": 2,
+   "haaren": 4,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Arbeits- und Hütehund aus dem britischen Grenzland. Über die Frühzeit kursieren viele Mythen, nur wenig ist bewiesen.",
+  "aufgabe": "Schafe hüten.",
+  "charakter": "Sehr arbeitsfreudig, aufmerksam und lernbegierig.",
+  "mag": [
+   "Hüten und Lenken",
+   "Agility",
+   "Denkaufgaben"
+  ],
+  "magNicht": [
+   "Unterforderung",
+   "Hektik ohne Ruhephasen"
+  ],
+  "pflege": "Mehrmals pro Woche bürsten.",
+  "bewegung": "Sehr hoch: körperlich und geistig täglich fordern.",
+  "gesundheit": [
+   "MDR1-Defekt (Arzneimittelempfindlichkeit)",
+   "Collie-Augenanomalie"
+  ],
+  "quelle": {
+   "titel": "Border Collie",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271167448"
+  },
+  "bild": null
+ },
+ {
+  "id": "australian-shepherd",
+  "name": "Australian Shepherd",
+  "groesse": "mittel",
+  "fci": 342,
+  "land": "USA",
+  "lebenserwartung": {
+   "median": 13.7,
+   "ci": "12,8–14,6",
+   "studienname": "Australian Shepherd"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 2,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Trotz des Namens in Nordamerika entstanden. Der Name soll daher rühren, dass baskische Schafhirten solche Hunde über Australien mitbrachten. Seit 1996 von der FCI anerkannt.",
+  "aufgabe": "Hütearbeit, vor allem in der Schafzucht.",
+  "charakter": "Aktiv, klug und arbeitswillig.",
+  "mag": [
+   "Aufgaben",
+   "Sport mit seinem Menschen"
+  ],
+  "magNicht": [
+   "Nur spazieren gehen",
+   "Langeweile"
+  ],
+  "pflege": "Mehrmals wöchentlich bürsten.",
+  "bewegung": "Sehr hoch; reine Spaziergänge reichen nicht.",
+  "gesundheit": [
+   "MDR1-Defekt",
+   "Katarakt",
+   "Epilepsie",
+   "Ellenbogendysplasie"
+  ],
+  "quelle": {
+   "titel": "Australian Shepherd",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272430814"
+  },
+  "bild": null
+ },
+ {
+  "id": "berner-sennenhund",
+  "name": "Berner Sennenhund",
+  "groesse": "gross",
+  "fci": 45,
+  "land": "Schweiz",
+  "lebenserwartung": {
+   "median": 10.1,
+   "ci": "9,8–10,4",
+   "studienname": "Bernese Mountain Dog"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 3,
+   "wohnung": 1,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Schweizer Sennenhund, früher „Dürrbächler“ genannt.",
+  "aufgabe": "Haus- und Hofhund.",
+  "charakter": "Selbstsicher, gutmütig und freundlich, mit Wachtrieb.",
+  "mag": [
+   "Kühles Wetter",
+   "Ziehen und Tragen",
+   "Familie"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Schnelle Wendungen und Sprünge",
+   "Viele Treppen"
+  ],
+  "pflege": "Langes Fell oft bürsten; haart stark.",
+  "bewegung": "Ruhige, ausdauernde Bewegung.",
+  "gesundheit": [
+   "Hüft- und Ellbogendysplasie",
+   "Erhöhtes Risiko für Krebs- und Nierenerkrankungen"
+  ],
+  "quelle": {
+   "titel": "Berner Sennenhund",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=268778401"
+  },
+  "bild": null
+ },
+ {
+  "id": "deutscher-boxer",
+  "name": "Deutscher Boxer",
+  "groesse": "gross",
+  "fci": 144,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 11.3,
+   "ci": "11,3–11,5",
+   "studienname": "Boxer"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 2,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Stammt vom Brabanter Bullenbeißer ab, in den Bulldogs eingekreuzt wurden. 1895 gründete sich in München der Boxer-Klub.",
+  "aufgabe": "Früher Jagdhelfer, später Diensthund.",
+  "charakter": "Ausgeglichen, ruhig und selbstbewusst, oft verspielt.",
+  "mag": [
+   "Toben",
+   "Familie"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Alleinsein"
+  ],
+  "pflege": "Kurzes Fell, wenig Aufwand.",
+  "bewegung": "Viel Bewegung, bei Hitze vorsichtig.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie",
+   "Atemprobleme durch kurzen Kopf",
+   "Taubheit"
+  ],
+  "quelle": {
+   "titel": "Deutscher Boxer",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=261608492"
+  },
+  "bild": null
+ },
+ {
+  "id": "deutsche-dogge",
+  "name": "Deutsche Dogge",
+  "groesse": "gross",
+  "fci": 235,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 10.6,
+   "ci": "10,4–11,0",
+   "studienname": "Great Dane"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 1,
+   "haaren": 3,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Doggenartige Hunde wurden im 19. Jahrhundert oft auf antike Vorfahren zurückgeführt; ob diese Zusammenhänge bestehen, ist ungewiss.",
+  "aufgabe": "Hetzjagd, etwa auf Wildschweine.",
+  "charakter": "Freundlich, liebevoll, anhänglich und mit hoher Reizschwelle.",
+  "mag": [
+   "Viel Platz zum Liegen",
+   "Nähe zur Familie"
+  ],
+  "magNicht": [
+   "Enge",
+   "Treppen",
+   "Wildes Toben nach dem Fressen"
+  ],
+  "pflege": "Kurzes Fell, wöchentlich bürsten.",
+  "bewegung": "Gleichmäßige Spaziergänge; junge Hunde schonen.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie",
+   "Magendrehung",
+   "Bandscheibenvorfälle",
+   "Taubheit (farbabhängig)"
+  ],
+  "quelle": {
+   "titel": "Deutsche Dogge",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270930243"
+  },
+  "bild": null
+ },
+ {
+  "id": "dobermann",
+  "name": "Dobermann",
+  "groesse": "gross",
+  "fci": 143,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 11.2,
+   "ci": "11,0–11,5",
+   "studienname": "Doberman Pinscher"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 1,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Benannt nach dem ersten bekannten Züchter Friedrich Louis Dobermann (1834–1894) aus Apolda, der mutige Hunde verschiedener Herkunft kreuzte.",
+  "aufgabe": "Wach-, Arbeits- und Gebrauchshund.",
+  "charakter": "Intelligent, temperamentvoll und wachsam.",
+  "mag": [
+   "Training",
+   "Hundesport",
+   "Enge Bindung"
+  ],
+  "magNicht": [
+   "Unterforderung",
+   "Kälte (dünnes Fell)"
+  ],
+  "pflege": "Kurzes Fell, sehr pflegeleicht.",
+  "bewegung": "Hoch, mit anspruchsvoller Beschäftigung.",
+  "gesundheit": [
+   "Dilatative Kardiomyopathie (Herzerkrankung)"
+  ],
+  "quelle": {
+   "titel": "Dobermann",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=267055639"
+  },
+  "bild": null
+ },
+ {
+  "id": "rottweiler",
+  "name": "Rottweiler",
+  "groesse": "gross",
+  "fci": 147,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 10.6,
+   "ci": "10,4–10,7",
+   "studienname": "Rottweiler"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 3,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Benannt nach der Stadt Rottweil, einem Zentrum des Viehhandels. Vermutet wird eine Abstammung von Hunden römischer Hirten.",
+  "aufgabe": "Helfer von Viehhändlern und Metzgern beim Treiben.",
+  "charakter": "Laut Standard freundlich, anhänglich, führig und nervenfest.",
+  "mag": [
+   "Aufgaben",
+   "Klare Führung",
+   "Familie"
+  ],
+  "magNicht": [
+   "Inkonsequenz",
+   "Provokation"
+  ],
+  "pflege": "Kurzes Fell, wenig Aufwand.",
+  "bewegung": "Regelmäßig und fordernd, mit gutem Training.",
+  "gesundheit": [
+   "Hüft- und Ellbogendysplasie"
+  ],
+  "quelle": {
+   "titel": "Rottweiler",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=266942928"
+  },
+  "bild": null
+ },
+ {
+  "id": "siberian-husky",
+  "name": "Siberian Husky",
+  "groesse": "mittel",
+  "fci": 270,
+  "land": "USA (Vorfahren aus Sibirien)",
+  "lebenserwartung": {
+   "median": 11.9,
+   "ci": "11,7–12,0",
+   "studienname": "Siberian Husky"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 5,
+   "wachsamkeit": 1
+  },
+  "herkunft": "Die Vorfahren begleiteten jahrhundertelang Nomadenvölker in Nordsibirien. Nach Schlittenhunderennen in Alaska um 1910 wurde die Zucht dort aufgebaut.",
+  "aufgabe": "Schlitten ziehen.",
+  "charakter": "Freundlich, sanftmütig, kontaktfreudig; kein Wachhund.",
+  "mag": [
+   "Laufen und Ziehen",
+   "Kälte",
+   "Rudelgesellschaft"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Alleinsein",
+   "Stillsitzen"
+  ],
+  "pflege": "Dichtes Fell oft bürsten; starker Fellwechsel.",
+  "bewegung": "Sehr hoch, am besten Zughundesport.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Siberian Husky",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271286778"
+  },
+  "bild": null
+ },
+ {
+  "id": "akita",
+  "name": "Akita",
+  "groesse": "gross",
+  "fci": 255,
+  "land": "Japan",
+  "lebenserwartung": {
+   "median": 11.4,
+   "ci": "11,1–11,6",
+   "studienname": "Akita"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 3,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Japanische Rasse, benannt nach der Präfektur Akita. Darstellungen ähnlicher Hunde gibt es seit dem 2. Jahrhundert v. Chr.",
+  "aufgabe": "Erst Jagd-, später Wach- und Schutzhund.",
+  "charakter": "Intelligent, ruhig, robust, mit Jagd- und Schutzverhalten.",
+  "mag": [
+   "Ruhe",
+   "Vertraute Menschen",
+   "Kühles Wetter"
+  ],
+  "magNicht": [
+   "Aufdringliche Fremde",
+   "Fremde Hunde"
+  ],
+  "pflege": "Dichtes Fell regelmäßig bürsten.",
+  "bewegung": "Mittel; an der Leine sicher führen.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Akita (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272726083"
+  },
+  "bild": null
+ },
+ {
+  "id": "shiba",
+  "name": "Shiba",
+  "groesse": "klein",
+  "fci": 257,
+  "land": "Japan",
+  "lebenserwartung": {
+   "median": 14.6,
+   "ci": "14,0–15,1",
+   "studienname": "Shiba Inu"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 4,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Kleinste der typisch japanischen Rassen; stammt von Jagdhunden der Bergregionen am Japanischen Meer. Die systematische Zucht begann 1928.",
+  "aufgabe": "Kleinwild und Vögel jagen.",
+  "charakter": "Eigenständig, wachsam und selbstbewusst.",
+  "mag": [
+   "Eigene Entscheidungen",
+   "Erkunden",
+   "Sauberkeit"
+  ],
+  "magNicht": [
+   "Zwang",
+   "Ungewolltes Anfassen"
+  ],
+  "pflege": "Dichtes Fell, im Fellwechsel viel bürsten.",
+  "bewegung": "Aktive Spaziergänge, oft an der Leine.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Shiba",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271387860"
+  },
+  "bild": null
+ },
+ {
+  "id": "cavalier-king-charles-spaniel",
+  "name": "Cavalier King Charles Spaniel",
+  "groesse": "klein",
+  "fci": 136,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 11.8,
+   "ci": "11,7–11,9",
+   "studienname": "Cavalier King Charles Spaniel"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 5,
+   "wohnung": 5,
+   "haaren": 3,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Vorbilder waren Hunde am Hof Karls I. und Karls II. Ab 1926 förderte ein Preisgeld von Roswell Eldridge die Zucht der längeren Nase.",
+  "aufgabe": "Gesellschaftshund am Hof.",
+  "charakter": "Munter, fröhlich, anpassungsfähig und folgsam.",
+  "mag": [
+   "Kinder",
+   "Schoß und Nähe",
+   "Andere Hunde"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Raue Töne"
+  ],
+  "pflege": "Seidiges Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Mäßig: tägliche Spaziergänge und Spiel.",
+  "gesundheit": [
+   "Endokardiose (Herzklappenerkrankung), sehr häufig"
+  ],
+  "quelle": {
+   "titel": "Cavalier King Charles Spaniel",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270792308"
+  },
+  "bild": null
+ },
+ {
+  "id": "havaneser",
+  "name": "Havaneser",
+  "groesse": "klein",
+  "fci": 250,
+  "land": "Westliches Mittelmeer / Kuba",
+  "lebenserwartung": {
+   "median": 14.5,
+   "ci": "ab 14,1",
+   "studienname": "Havanese"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 4,
+   "familie": 5,
+   "anfaenger": 5,
+   "wohnung": 5,
+   "haaren": 1,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Entwickelte sich an den Küsten Spaniens und Italiens und wurde früh von Kapitänen nach Kuba gebracht.",
+  "aufgabe": "Gesellschaftshund.",
+  "charakter": "Lebhaft, fröhlich, anhänglich und verschmust.",
+  "mag": [
+   "Mit Kindern spielen",
+   "Im Mittelpunkt stehen"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Verfilzungen"
+  ],
+  "pflege": "Seidiges Fell sehr oft bürsten und kämmen.",
+  "bewegung": "Mäßig, mit Spiel und Beschäftigung.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Havaneser",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=256400912"
+  },
+  "bild": null
+ },
+ {
+  "id": "malteser",
+  "name": "Malteser",
+  "groesse": "klein",
+  "fci": 65,
+  "land": "Zentraler Mittelmeerraum",
+  "lebenserwartung": {
+   "median": 13.1,
+   "ci": "12,6–13,5",
+   "studienname": "Maltese"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 5,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 1,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Die Herkunft ist nicht vollständig geklärt; vermutlich verbreiteten phönizische Händler die Ahnen vor über 2000 Jahren im Mittelmeerraum.",
+  "aufgabe": "Begleithund.",
+  "charakter": "Lebhaft, anhänglich und verspielt.",
+  "mag": [
+   "Nähe",
+   "Kurze Spiele"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Verfilzungen"
+  ],
+  "pflege": "Langes Fell täglich pflegen.",
+  "bewegung": "Moderate Spaziergänge.",
+  "gesundheit": [
+   "Patellaluxation",
+   "Probleme durch kurzen Kopf möglich"
+  ],
+  "quelle": {
+   "titel": "Malteser (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270718045"
+  },
+  "bild": null
+ },
+ {
+  "id": "mops",
+  "name": "Mops",
+  "groesse": "klein",
+  "fci": 253,
+  "land": "Ursprung Asien (vermutlich China)",
+  "lebenserwartung": {
+   "median": 11.6,
+   "ci": "11,4–11,8",
+   "studienname": "Pug"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Vermutlich vor mehr als 2000 Jahren in China gezüchtet; im 16. Jahrhundert gelangten die Vorfahren mit der Ostindien-Kompanie in die Niederlande.",
+  "aufgabe": "Kaiserlicher Gesellschaftshund.",
+  "charakter": "Charmant, ausgeglichen, fröhlich und mutig.",
+  "mag": [
+   "Kuscheln",
+   "Fressen",
+   "Gesellschaft"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Anstrengung"
+  ],
+  "pflege": "Kurzes Fell, haart viel; Falten reinigen.",
+  "bewegung": "Gemäßigt, Gewicht im Blick behalten.",
+  "gesundheit": [
+   "Brachycephales Syndrom (Atemprobleme)",
+   "Neigung zu Übergewicht"
+  ],
+  "quelle": {
+   "titel": "Mops",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273009083"
+  },
+  "bild": null
+ },
+ {
+  "id": "yorkshire-terrier",
+  "name": "Yorkshire Terrier",
+  "groesse": "klein",
+  "fci": 86,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.3,
+   "ci": "13,3–13,4",
+   "studienname": "Yorkshire Terrier"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 4,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 5,
+   "haaren": 1,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Seit Ende des 19. Jahrhunderts von armen Arbeiterfamilien in nordenglischen Industriestädten gezüchtet.",
+  "aufgabe": "Ratten und Mäuse jagen.",
+  "charakter": "Selbstbewusst, lebhaft, wachsam und intelligent.",
+  "mag": [
+   "Entdecken",
+   "Spiele",
+   "Aufmerksamkeit"
+  ],
+  "magNicht": [
+   "Inkonsequenz",
+   "Grobe Behandlung"
+  ],
+  "pflege": "Langes Fell täglich kämmen oder kürzen.",
+  "bewegung": "Mittel.",
+  "gesundheit": [
+   "Linsenverlagerung im Auge"
+  ],
+  "quelle": {
+   "titel": "Yorkshire Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273094471"
+  },
+  "bild": null
+ },
+ {
+  "id": "jack-russell-terrier",
+  "name": "Jack Russell Terrier",
+  "groesse": "klein",
+  "fci": 345,
+  "land": "Australien (Ursprung Großbritannien)",
+  "lebenserwartung": {
+   "median": 13.3,
+   "ci": "13,2–13,3",
+   "studienname": "Jack Russell Terrier"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 2,
+   "haaren": 3,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Pfarrer John Russell (1795–1883) begründete den Schlag; 1819 kaufte er die Hündin „Trump“. Weiterentwickelt wurde die Rasse in Australien.",
+  "aufgabe": "Arbeits- und Jagdterrier, vor allem für die Fuchsjagd.",
+  "charakter": "Lebhaft, wachsam, kühn und freundlich.",
+  "mag": [
+   "Graben",
+   "Ballspiele",
+   "Action"
+  ],
+  "magNicht": [
+   "Langeweile",
+   "Stillsitzen"
+  ],
+  "pflege": "Wöchentlich bürsten, Rauhaar gelegentlich trimmen.",
+  "bewegung": "Sehr viel.",
+  "gesundheit": [
+   "Ataxie und Myelopathie (selten, erblich)",
+   "Linsenverlagerung"
+  ],
+  "quelle": {
+   "titel": "Jack Russell Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=256692054"
+  },
+  "bild": null
+ },
+ {
+  "id": "west-highland-white-terrier",
+  "name": "West Highland White Terrier",
+  "groesse": "klein",
+  "fci": 85,
+  "land": "Großbritannien (Schottland)",
+  "lebenserwartung": {
+   "median": 13.4,
+   "ci": "13,3–13,5",
+   "studienname": "West Highland White Terrier"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Die ersten Linien werden der Familie Malcolm in Poltalloch zugeschrieben; 1905 entstanden Rasseclub und Standard.",
+  "aufgabe": "Jagdterrier.",
+  "charakter": "Munter, selbstbewusst und eigenwillig.",
+  "mag": [
+   "Buddeln",
+   "Spielen"
+  ],
+  "magNicht": [
+   "Langeweile"
+  ],
+  "pflege": "Regelmäßig bürsten und trimmen.",
+  "bewegung": "Mittel bis viel.",
+  "gesundheit": [
+   "Neigung zu Allergien"
+  ],
+  "quelle": {
+   "titel": "West Highland White Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=261245078"
+  },
+  "bild": null
+ },
+ {
+  "id": "english-cocker-spaniel",
+  "name": "English Cocker Spaniel",
+  "groesse": "mittel",
+  "fci": 5,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.3,
+   "ci": "13,2–13,3",
+   "studienname": "English Cocker Spaniel"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 3,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Britischer Stöberhund; der Name geht auf die Jagd auf Waldschnepfen (englisch woodcock) zurück.",
+  "aufgabe": "Waldschnepfen und Niederwild aufstöbern.",
+  "charakter": "Fröhlich, eifrig und anhänglich.",
+  "mag": [
+   "Stöbern",
+   "Apportieren",
+   "Wasser"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Untätigkeit"
+  ],
+  "pflege": "Ohren und Behang oft bürsten und kontrollieren.",
+  "bewegung": "Viel, mit Suchspielen.",
+  "gesundheit": [
+   "Epilepsie",
+   "Taubheit"
+  ],
+  "quelle": {
+   "titel": "English Cocker Spaniel",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269758689"
+  },
+  "bild": null
+ },
+ {
+  "id": "dalmatiner",
+  "name": "Dalmatiner",
+  "groesse": "gross",
+  "fci": 153,
+  "land": "Kroatien",
+  "lebenserwartung": {
+   "median": 13.2,
+   "ci": "13,0–13,3",
+   "studienname": "Dalmatian"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 1,
+   "familie": 4,
+   "anfaenger": 2,
+   "wohnung": 2,
+   "haaren": 3,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Die genaue Herkunft ist unklar; der Name wird oft auf Dalmatien zurückgeführt. In viktorianischer Zeit war er in England als Kutschenbegleiter beliebt.",
+  "aufgabe": "Kutschen begleiten.",
+  "charakter": "Sehr freundlich, sensibel, lebhaft und verschmust.",
+  "mag": [
+   "Lange Läufe",
+   "Lob",
+   "Kuscheln"
+  ],
+  "magNicht": [
+   "Strenge",
+   "Unterforderung"
+  ],
+  "pflege": "Kurzes Fell, haart stark.",
+  "bewegung": "Sehr viel Ausdauer.",
+  "gesundheit": [
+   "Taubheit"
+  ],
+  "quelle": {
+   "titel": "Dalmatiner",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271916203"
+  },
+  "bild": null
+ },
+ {
+  "id": "neufundlaender",
+  "name": "Neufundländer",
+  "groesse": "gross",
+  "fci": 50,
+  "land": "Kanada",
+  "lebenserwartung": {
+   "median": 11.0,
+   "ci": "10,9–11,6",
+   "studienname": "Newfoundland"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 1,
+   "haaren": 5,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Heimat ist die Insel Neufundland. Vermutlich mischten sich dort europäische Fischerhunde mit den Hunden der Ureinwohner.",
+  "aufgabe": "Arbeitshund der Fischer; Zug- und Wasserarbeit.",
+  "charakter": "Freundlich, ruhig und ausgeglichen.",
+  "mag": [
+   "Schwimmen",
+   "Kühle",
+   "Kinder und Familie"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Enge"
+  ],
+  "pflege": "Dichtes Fell oft bürsten.",
+  "bewegung": "Mäßig, gern im Wasser.",
+  "gesundheit": [
+   "Hüft- und Ellbogendysplasie",
+   "Kreuzbandriss",
+   "Herzerkrankung (DCM)"
+  ],
+  "quelle": {
+   "titel": "Neufundländer",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=262408215"
+  },
+  "bild": null
+ },
+ {
+  "id": "bernhardiner",
+  "name": "Bernhardiner",
+  "groesse": "gross",
+  "fci": 61,
+  "land": "Schweiz",
+  "lebenserwartung": {
+   "median": 9.3,
+   "ci": "9,0–9,8",
+   "studienname": "St Bernard"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 1,
+   "haaren": 5,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Benannt nach dem Hospiz auf dem Großen St. Bernhard (gegründet um 1050); Hunde halfen den Mönchen vermutlich ab Ende des 17. Jahrhunderts.",
+  "aufgabe": "Begleiter und Helfer der Mönche am Pass.",
+  "charakter": "Sensibel, sanftmütig, ruhig und beschützend.",
+  "mag": [
+   "Nähe zur Familie",
+   "Schnee"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Treppen",
+   "Alleinsein"
+  ],
+  "pflege": "Regelmäßig bürsten; sabbert.",
+  "bewegung": "Ruhige Spaziergänge.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie",
+   "Knochenkrebs",
+   "Magendrehung"
+  ],
+  "quelle": {
+   "titel": "Bernhardiner",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=263184480"
+  },
+  "bild": null
+ },
+ {
+  "id": "whippet",
+  "name": "Whippet",
+  "groesse": "mittel",
+  "fci": 162,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 13.4,
+   "ci": "13,2–13,7",
+   "studienname": "Whippet"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 1,
+   "familie": 5,
+   "anfaenger": 5,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 1
+  },
+  "herkunft": "Im 19. Jahrhundert – laut Überlieferung von Bergleuten – zur Sichtjagd auf Kaninchen eingesetzt; erster Standard 1891.",
+  "aufgabe": "Kaninchen auf Sicht jagen, später Hunderennen.",
+  "charakter": "Freundlich, anhänglich, ausgeglichen und anpassungsfähig.",
+  "mag": [
+   "Sprinten",
+   "Weiche, warme Plätze"
+  ],
+  "magNicht": [
+   "Kälte",
+   "Grobheit"
+  ],
+  "pflege": "Sehr wenig: gelegentlich abreiben.",
+  "bewegung": "Spaziergänge plus sicherer Freilauf zum Rennen.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Whippet (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=260197031"
+  },
+  "bild": null
+ },
+ {
+  "id": "magyar-vizsla",
+  "name": "Magyar Vizsla",
+  "groesse": "gross",
+  "fci": 57,
+  "land": "Ungarn",
+  "lebenserwartung": {
+   "median": 13.5,
+   "ci": "13,2–13,9",
+   "studienname": "Vizsla"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 1,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 2,
+   "haaren": 2,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Die Rasse entstand Anfang des 20. Jahrhunderts neu; einen solchen Hundetyp sollen schon die Magyaren mitgebracht haben. FCI-Anerkennung 1936.",
+  "aufgabe": "Vielseitiger Vorsteh- und Jagdhund.",
+  "charakter": "Lernwillig, sensibel und menschenfreundlich.",
+  "mag": [
+   "Laufen",
+   "Apportieren",
+   "Körperkontakt"
+  ],
+  "magNicht": [
+   "Harte Erziehung",
+   "Alleinsein"
+  ],
+  "pflege": "Kurzes Fell, sehr pflegeleicht.",
+  "bewegung": "Sehr viel.",
+  "gesundheit": [
+   "Vizsla-Myositis (Kaumuskel-Erkrankung)"
+  ],
+  "quelle": {
+   "titel": "Kurzhaariger Ungarischer Vorstehhund",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=266347916"
+  },
+  "bild": null
+ },
+ {
+  "id": "weimaraner",
+  "name": "Weimaraner",
+  "groesse": "gross",
+  "fci": 99,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 12.8,
+   "ci": "12,6–13,0",
+   "studienname": "Weimaraner"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 2,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Anfang des 19. Jahrhunderts am Weimarer Hof gehalten; planmäßige Zucht ab etwa 1890. Die Entstehung selbst ist umstritten.",
+  "aufgabe": "Vorstehhund, besonders für die Arbeit nach dem Schuss.",
+  "charakter": "Vielseitig, anhänglich und ausdauernd.",
+  "mag": [
+   "Nasenarbeit",
+   "Aufgaben mit seinem Menschen"
+  ],
+  "magNicht": [
+   "Untätigkeit",
+   "Alleinsein"
+  ],
+  "pflege": "Je nach Haarart wenig bis mittel.",
+  "bewegung": "Sehr viel, ideal mit Jagd- oder Sucharbeit.",
+  "gesundheit": [
+   "Hüftgelenksdysplasie"
+  ],
+  "quelle": {
+   "titel": "Weimaraner",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270792368"
+  },
+  "bild": null
+ },
+ {
+  "id": "samojede",
+  "name": "Samojede",
+  "groesse": "mittel",
+  "fci": 212,
+  "land": "Nordrussland / Sibirien",
+  "lebenserwartung": {
+   "median": 13.1,
+   "ci": "12,7–13,5",
+   "studienname": "Samoyed"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 4,
+   "familie": 5,
+   "anfaenger": 3,
+   "wohnung": 2,
+   "haaren": 5,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Entstand aus Hunden samojedischer Völker in Sibirien. Ab 1894 brachte Ernest Kilburn-Scott erste Tiere nach England.",
+  "aufgabe": "Hunde der samojedischen Völker zum Arbeiten und Begleiten.",
+  "charakter": "Freundlich, aufgeschlossen und lebhaft.",
+  "mag": [
+   "Kälte",
+   "Gesellschaft",
+   "Ziehen"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Alleinsein"
+  ],
+  "pflege": "Dickes Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Viel.",
+  "gesundheit": [
+   "Diabetes mellitus (erblich gehäuft)"
+  ],
+  "quelle": {
+   "titel": "Samojede (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273008522"
+  },
+  "bild": null
+ },
+ {
+  "id": "welsh-corgi-pembroke",
+  "name": "Welsh Corgi Pembroke",
+  "groesse": "klein",
+  "fci": 39,
+  "land": "Großbritannien (Wales)",
+  "lebenserwartung": {
+   "median": 13.2,
+   "ci": "12,7–13,6",
+   "studienname": "Pembroke Welsh Corgi"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 3,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Stammt aus Wales und ist seit dem 12. Jahrhundert als Viehhund bekannt. 1925 anerkannt, seit 1934 getrennt vom Cardigan.",
+  "aufgabe": "Vieh treiben.",
+  "charakter": "Aufgeweckt, wachsam und arbeitsfreudig.",
+  "mag": [
+   "Treiben und Lenken",
+   "Leckerlis",
+   "Familie"
+  ],
+  "magNicht": [
+   "Übergewicht",
+   "Hohe Sprünge"
+  ],
+  "pflege": "Mittellanges Fell oft bürsten.",
+  "bewegung": "Mittel bis viel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Welsh Corgi Pembroke",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272094844"
+  },
+  "bild": null
+ },
+ {
+  "id": "collie",
+  "name": "Collie (Langhaar)",
+  "groesse": "gross",
+  "fci": null,
+  "land": "Großbritannien (Schottland)",
+  "lebenserwartung": {
+   "median": 13.3,
+   "ci": "13,3–13,6",
+   "studienname": "Collie"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 3,
+   "haaren": 3,
+   "wachsamkeit": 3
+  },
+  "herkunft": "„Collie“ bezeichnet eine Gruppe eng verwandter britischer Hütehunde; bekannt ist vor allem der langhaarige Schottische Schäferhund.",
+  "aufgabe": "Schafe hüten.",
+  "charakter": "Sanft, aufmerksam und familienbezogen.",
+  "mag": [
+   "Gemeinsame Aufgaben",
+   "Familie"
+  ],
+  "magNicht": [
+   "Lärm und Härte"
+  ],
+  "pflege": "Langes Fell oft bürsten.",
+  "bewegung": "Mittel bis viel.",
+  "gesundheit": [
+   "MDR1-Defekt (Arzneimittelempfindlichkeit)"
+  ],
+  "quelle": {
+   "titel": "Collie (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=273027093"
+  },
+  "bild": null
+ },
+ {
+  "id": "irish-red-setter",
+  "name": "Irish Red Setter",
+  "groesse": "gross",
+  "fci": 120,
+  "land": "Irland",
+  "lebenserwartung": {
+   "median": 12.9,
+   "ci": "12,6–13,1",
+   "studienname": "Irish Setter"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 3,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Im 19. Jahrhundert verfeinert; hervorgegangen aus Spaniel, English Setter und Pointer.",
+  "aufgabe": "Vorstehhund für die Jagd, besonders auf Schnepfen im Sumpf.",
+  "charakter": "Lebhaft, freundlich und sehr aktiv.",
+  "mag": [
+   "Weites Rennen",
+   "Wittern"
+  ],
+  "magNicht": [
+   "Kurze Runden",
+   "Untätigkeit"
+  ],
+  "pflege": "Seidiges Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Zwei bis drei Stunden täglich.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Irish Red Setter",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=249928716"
+  },
+  "bild": null
+ }
+]
