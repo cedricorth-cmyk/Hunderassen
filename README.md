@@ -1,6 +1,6 @@
 # Hunderassen – Pfotenwelt
 
-Web-App über Hunde und Hunderassen: Lexikon, Geschichte, zwei Tests, Vergleich, Favoriten, Futter-Warnungen und Quiz.
+Web-App über Hunde und Hunderassen: Lexikon mit 60 Rassen, Geschichte, zwei Tests, Vergleich, Favoriten, Quiz, Ratgeber (erster Hund, Tierschutz, Erste Hilfe, Futter), Rechner für Alter und Kosten, Hundenamen, Kinder-Ecke und Suche. Installierbar und offline nutzbar.
 
 ## Starten
 

@@ -20,6 +20,10 @@ export interface Breed {
   bewegung: string;
   gesundheit: string[];
   quelle: { titel: string; url: string };
+  /** Auflagen oder Verbote für die Haltung möglich */
+  auflagen?: boolean;
+  /** CSS object-position, damit beim Zuschnitt der Kopf sichtbar bleibt */
+  fokus?: string;
   bild: { author: string; license: string; licenseUrl: string; source: string } | null;
 }
 

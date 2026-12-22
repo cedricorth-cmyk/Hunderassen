@@ -1,130 +1,4 @@
 {
- "dackel": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kurzhaardackel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Toschka at de.wikipedia",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Kurzhaardackel.jpg"
- },
- "franzoesische-bulldogge": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Hund_2H1A4842WI.jpg/960px-Hund_2H1A4842WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Kora27",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Hund_2H1A4842WI.jpg"
- },
- "chihuahua": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chihuahuasmoothcoat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Tatiana Borisova",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Chihuahuasmoothcoat.jpg"
- },
- "border-collie": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/d/dd/BC_R%C3%BCde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "René Gómez",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:BC_R%C3%BCde.jpg"
- },
- "australian-shepherd": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Australian_Shepherd_Blue_Merle.jpg/960px-Australian_Shepherd_Blue_Merle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Martin Voss",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
- },
- "berner-sennenhund": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg/960px-Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Pleple2000",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg"
- },
- "deutscher-boxer": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Male_fawn_Boxer_undocked.jpg/960px-Male_fawn_Boxer_undocked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Mood210",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
- },
- "deutsche-dogge": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Great_Dane_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "The original uploader was Sannse at English Wikipedia.",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Great_Dane_600.jpg"
- },
- "dobermann": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Jean_Dark_Sn%C3%B6_of_Sweden.jpg/960px-Jean_Dark_Sn%C3%B6_of_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Felill",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Jean_Dark_Sn%C3%B6_of_Sweden.jpg"
- },
- "rottweiler": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rottweiler.jpg/960px-Rottweiler.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "unbekannt",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Rottweiler.jpg"
- },
- "siberian-husky": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Siberianhuskyn.JPG/960px-Siberianhuskyn.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Joern Hauke Jörn Hauke",
-  "license": "CC BY-SA 3.0 de",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-  "source": "https://commons.wikimedia.org/wiki/File:Siberianhuskyn.JPG"
- },
- "akita": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Male_Akita_Inu.jpg/960px-Male_Akita_Inu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Azurfrog",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Male_Akita_Inu.jpg"
- },
- "shiba": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Taro_%28black_and_tan%2C_reu%29_-_Chiko_%28rood%2C_reu%29_-_Ichigo_%28rood%2C_teef%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Wesl90",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Taro_(black_and_tan,_reu)_-_Chiko_(rood,_reu)_-_Ichigo_(rood,_teef).jpg"
- },
- "cavalier-king-charles-spaniel": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/5/5f/CarterBIS.Tiki.13.6.09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Andreweatock",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"
- },
- "havaneser": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bichon_Havanese_Yoyo.png/960px-Bichon_Havanese_Yoyo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Szabozs",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Bichon_Havanese_Yoyo.png"
- },
- "malteser": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/01_AKC_Maltese_Dog_Show_2013.jpg/960px-01_AKC_Maltese_Dog_Show_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "SheltieBoy",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:01_AKC_Maltese_Dog_Show_2013.jpg"
- },
- "mops": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Neo_The_Chosen_Pug.jpg/960px-Neo_The_Chosen_Pug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Renexist",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Neo_The_Chosen_Pug.jpg"
- },
- "yorkshire-terrier": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Filou_DSC01224_ji.jpg/960px-Filou_DSC01224_ji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Pelz",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Filou_DSC01224_ji.jpg"
- },
  "jack-russell-terrier": {
   "datei": "https://upload.wikimedia.org/wikipedia/commons/a/a1/08115455_JRT_braun_glatt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
   "author": "Alephalpha",
@@ -201,5 +75,187 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg"
+ },
+ "rhodesian-ridgeback": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Akani_Stehbild.JPG/960px-Akani_Stehbild.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Vulkano12",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Akani_Stehbild.JPG"
+ },
+ "sheltie": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sheltie_Isle_of_Mull.jpg/960px-Sheltie_Isle_of_Mull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Alicepearsons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sheltie_Isle_of_Mull.jpg"
+ },
+ "bearded-collie": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Bearded_Collie.jpg/960px-Bearded_Collie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "marbla123",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bearded_Collie.jpg"
+ },
+ "flat-coated-retriever": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Flat_Coated_Retriever.jpg/960px-Flat_Coated_Retriever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Fesoj-wr",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever.jpg"
+ },
+ "boston-terrier": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/6/66/BostonTerrierBrindleStand_w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "The original uploader was Elf at English Wikipedia.",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BostonTerrierBrindleStand_w.jpg"
+ },
+ "bichon-frise": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bichon_Fris%C3%A9_-_studdogbichon.jpg/960px-Bichon_Fris%C3%A9_-_studdogbichon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Heike Andres",
+  "license": "CC BY-SA 3.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+ },
+ "pekingese": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Pekinas001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Hugo.arg at Lithuanian Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Pekinas001.JPG"
+ },
+ "shih-tzu": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Shih_Tzu_Reference_-21.jpg/960px-Shih_Tzu_Reference_-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "claralieu",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shih_Tzu_Reference_-21.jpg"
+ },
+ "chow-chow": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/ChowChow2Szczecin.jpg/960px-ChowChow2Szczecin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Remigiusz Józefowicz",
+  "license": "CC BY-SA 2.5 pl",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/pl/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:ChowChow2Szczecin.jpg"
+ },
+ "basset-hound": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Basset_Hound_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "siehe Commons-Seite",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Basset_Hound_600.jpg"
+ },
+ "greyhound": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/GraceTheGreyhound.jpg/960px-GraceTheGreyhound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Neurodoc",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"
+ },
+ "afghanischer-windhund": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Afghan_Hound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Photo by Sannse at the City of Birmingham Championship Dog Show, 29th August 2003",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Afghan_Hound.jpg"
+ },
+ "alaskan-malamute": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Alaskan_Malamute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "SCMW",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alaskan_Malamute.jpg"
+ },
+ "schnauzer": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Devil_Denny_Goldest_Danubius.jpg/960px-Devil_Denny_Goldest_Danubius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Petrucha",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Devil_Denny_Goldest_Danubius.jpg"
+ },
+ "airedale-terrier": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Airedale-terrier-charles14m.jpg/960px-Airedale-terrier-charles14m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Zuni1520",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Airedale-terrier-charles14m.jpg"
+ },
+ "bullterrier": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Bullterrierrouge_femelle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Wesboul",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bullterrierrouge_femelle.jpg"
+ },
+ "staffordshire-bullterrier": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/3/32/Staffordshire_Bull_Terrier_%22Chaman%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Celticoak",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_%22Chaman%22.jpg"
+ },
+ "leonberger": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Grupp_2_LEONBERGER%2C_C.I.B._NO_V%26NORD_V-14_NO_V-15_NORD_UCH_SE_JV-13_SE_V-14_-15_Namupalan_Bling_Smack_Chap_%2824264081756%29.jpg/960px-Grupp_2_LEONBERGER%2C_C.I.B._NO_V%26NORD_V-14_NO_V-15_NORD_UCH_SE_JV-13_SE_V-14_-15_Namupalan_Bling_Smack_Chap_%2824264081756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Svenska Mässan from Sweden",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grupp_2_LEONBERGER,_C.I.B._NO_V%26NORD_V-14_NO_V-15_NORD_UCH_SE_JV-13_SE_V-14_-15_Namupalan_Bling_Smack_Chap_(24264081756).jpg"
+ },
+ "hovawart": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Helos_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Ursula Schneider / Nürmbrecht",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Helos_11.jpg"
+ },
+ "briard": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/7/78/Aramis-briard.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "Jtreier",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Aramis-briard.JPG"
+ },
+ "belgischer-schaeferhund": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Female_Malinois_2005-01-29.jpg/960px-Female_Malinois_2005-01-29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "User:Caronna",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Female_Malinois_2005-01-29.jpg"
+ },
+ "englische-bulldogge": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Racib%C3%B3rz_2007_082.jpg/960px-Racib%C3%B3rz_2007_082.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Pleple2000",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Racib%C3%B3rz_2007_082.jpg"
+ },
+ "cairn-terrier": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cairn_Terrier_-_003.jpg/960px-Cairn_Terrier_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Bitjungle",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cairn_Terrier_-_003.jpg"
+ },
+ "papillon": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Spaniel_miniaturowy_kontynentalny_phalene_546.jpg/960px-Spaniel_miniaturowy_kontynentalny_phalene_546.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Pleple2000",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Spaniel_miniaturowy_kontynentalny_phalene_546.jpg"
+ },
+ "collie": {
+  "datei": "https://upload.wikimedia.org/wikipedia/commons/4/48/Rough_Collie_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "author": "siehe Commons-Seite",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Rough_Collie_600.jpg"
+ },
+ "whippet": {
+  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Hondenras_Whippet.jpg/960px-Hondenras_Whippet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "author": "Robbe1234",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hondenras_Whippet.jpg"
  }
 }

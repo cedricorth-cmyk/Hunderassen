@@ -6,8 +6,8 @@ import { passFragen, top3, type Angaben } from '../src/lib/passtest';
 import { eindeutigeAufgabe, erzeugeQuiz, quizLand } from '../src/lib/quiz';
 
 describe('Daten', () => {
-  it('enthält mindestens 30 Rassen mit eindeutigen ids', () => {
-    expect(breeds.length).toBeGreaterThanOrEqual(30);
+  it('enthält mindestens 60 Rassen mit eindeutigen ids', () => {
+    expect(breeds.length).toBeGreaterThanOrEqual(60);
     expect(new Set(breeds.map((b) => b.id)).size).toBe(breeds.length);
   });
 
@@ -18,7 +18,9 @@ describe('Daten', () => {
     expect(['klein', 'mittel', 'gross']).toContain(b.groesse);
     expect(Object.values(b.werte)).toHaveLength(7);
     for (const v of Object.values(b.werte)) expect([1, 2, 3, 4, 5]).toContain(v);
-    expect(b.lebenserwartung.median).toBeGreaterThan(5);
+    // Der Hovawart kommt in der genutzten Studie nicht vor.
+    if (b.id === 'hovawart') expect(b.lebenserwartung.median).toBeNull();
+    else expect(b.lebenserwartung.median).toBeGreaterThan(5);
     expect(b.quelle.url).toMatch(/^https:\/\/de\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/);
     if (b.bild) {
       expect(b.bild.license).toMatch(/^(CC0|CC BY|Public domain)/);
@@ -33,8 +35,8 @@ describe('Suche und Filter', () => {
 
   it('ohne Filter kommt alles', () => expect(namen({})).toHaveLength(breeds.length));
   it('findet mit und ohne Umlaut', () => {
-    expect(namen({ suche: 'schäfer' })).toEqual(['Deutscher Schäferhund']);
-    expect(namen({ suche: 'SCHAEFER' })).toEqual(['Deutscher Schäferhund']);
+    expect(namen({ suche: 'schäfer' }).sort()).toEqual(['Belgischer Schäferhund', 'Deutscher Schäferhund']);
+    expect(namen({ suche: 'SCHAEFER' })).toHaveLength(2);
   });
   it('findet nach Land', () => expect(namen({ suche: 'japan' }).sort()).toEqual(['Akita', 'Shiba']));
   it('liefert nichts bei Unsinn', () => expect(namen({ suche: 'xyz123' })).toEqual([]));
