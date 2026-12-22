@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { breeds } from '../src/lib/breeds';
 import { kosten, menschenjahre } from '../src/lib/rechner';
 import { erzeugeMemory } from '../src/lib/memory';
+import { index, suche } from '../src/lib/suche';
 import { ratgeber } from '../src/data/ratgeber';
 import { namen } from '../src/data/namen';
 import { hinweise } from '../src/lib/passtest';
@@ -38,6 +39,14 @@ describe('Ratgeber und Suche', () => {
     for (const r of ratgeber) expect(r.quellen.length).toBeGreaterThan(0);
     expect(ratgeber.find((r) => r.pfad === '/erste-hilfe')?.tierarzt).toBe(true);
   });
+  it('findet Rassen, Ratgeber und Futter', () => {
+    expect(suche('beagle')[0]?.pfad).toBe('/rassen/beagle');
+    expect(suche('hitzschlag').map((e) => e.pfad)).toContain('/erste-hilfe');
+    expect(suche('rosinen').map((e) => e.pfad)).toContain('/futter');
+    expect(suche('  ')).toEqual([]);
+    expect(suche('qqqxyz')).toEqual([]);
+  });
+  it('hat eindeutige Schlüssel', () => expect(new Set(index.map((e) => `${e.pfad}-${e.titel}`)).size).toBe(index.length));
   it('warnt bei Rassen mit Auflagen', () => {
     const b = breeds.find((x) => x.id === 'bullterrier');
     expect(b && hinweise(b, { wohnen: 'garten', zeit: 'viel', erfahrung: 'viel', kinder: 'keine', allergie: 'nein', groesse: 'egal' }).join()).toContain('Auflagen');

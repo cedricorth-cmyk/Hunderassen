@@ -71,6 +71,15 @@ thead th { width:28%; }
 .titel { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; }
 .titel h1 { margin:.5rem 0; }
 
+nav { align-items:flex-start; }
+nav details { position:relative; }
+nav summary { cursor:pointer; padding:.35rem .7rem; border-radius:99px; list-style:none; }
+nav summary::-webkit-details-marker { display:none; }
+nav summary::after { content:' ▾'; }
+nav details.aktiv > summary { background:var(--akzent); color:var(--auf-akzent); }
+nav details ul { position:absolute; z-index:5; top:100%; left:0; min-width:15rem; margin:.25rem 0 0; padding:.4rem; list-style:none; background:var(--flaeche); border:2px solid var(--rand); border-radius:.9rem; display:flex; flex-direction:column; }
+nav details ul a { display:block; }
+@media (max-width:700px) { nav details { width:100%; } nav details ul { position:static; margin-left:.75rem; } }
 .checkliste { list-style:none; padding:0; }
 .checkliste .haken { align-items:flex-start; }
 .checkliste input { margin-top:.4rem; }
@@ -83,3 +92,4 @@ input[type='number'] { padding:.4rem; border:2px solid var(--rand); border-radiu
 @media (min-width:600px) { .memory { grid-template-columns:repeat(4,1fr); } }
 .memory button { width:100%; aspect-ratio:1; padding:0; overflow:hidden; font-size:2rem; background:var(--flaeche); }
 .memory img { height:100%; aspect-ratio:1; border-radius:0; }
+.suchtreffer span { color:var(--leise); font-size:.85rem; margin-left:.5rem; }

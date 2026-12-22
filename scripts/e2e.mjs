@@ -11,7 +11,7 @@ const fehler = [];
 const pruefe = (bedingung, text) => bedingung || fehler.push(text);
 mkdirSync('screenshots', { recursive: true });
 
-const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'erster-hund', 'tierschutz', 'erste-hilfe', 'hundealter', 'kosten', 'namen', 'kinder',  'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
+const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'erster-hund', 'tierschutz', 'erste-hilfe', 'hundealter', 'kosten', 'namen', 'kinder', 'suche?q=hund', 'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
 const browser = await chromium.launch();
 
 for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desktop', { width: 1280, height: 900 }]]) {
@@ -90,6 +90,7 @@ for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desk
     pruefe((await page.locator('.karte').count()) === 1, `${wo()} Favorit nicht gespeichert`);
     if (geraet === 'handy') {
       await page.getByRole('button', { name: 'Menü' }).click();
+      await page.locator('summary', { hasText: 'Mitmachen' }).click();
       await page.getByRole('link', { name: 'Quiz' }).click();
       await page.getByRole('link', { name: 'Quiz' }).waitFor({ state: 'hidden', timeout: 3000 }).catch(() => fehler.push(`${wo()} Menü bleibt offen`));
     }
@@ -121,11 +122,43 @@ for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desk
       for (const [k, r] of bilder.entries()) if (r === rasse && (await karten.nth(k).getAttribute('aria-label')).includes('verdeckt')) await karten.nth(k).click();
     }
     await page.getByText(/Geschafft in/).waitFor({ timeout: 3000 }).catch(() => fehler.push(`${wo()} Memory nicht lösbar`));
+    await geh('suche');
+    await page.getByRole('searchbox').fill('hitzschlag');
+    await page.locator('.suchtreffer a', { hasText: 'Erste Hilfe' }).click();
+    await page.getByRole('heading', { level: 1, name: 'Erste Hilfe' }).waitFor({ timeout: 3000 }).catch(() => fehler.push(`${wo()} Suchtreffer führt nicht zum Ziel`));
+    if (geraet === 'desktop') {
+      await page.locator('summary', { hasText: 'Ratgeber' }).click();
+      await page.keyboard.press('Escape');
+      pruefe((await page.locator('nav details[open]').count()) === 0, `${wo()} Menü schließt nicht mit Escape`);
+    }
+
     const vorher = await page.evaluate(() => document.documentElement.dataset.theme);
     await page.getByRole('button', { name: /Hell|Dunkel/ }).click();
     pruefe(vorher !== (await page.evaluate(() => document.documentElement.dataset.theme)), `${wo()} Farbmodus wechselt nicht`);
     await context.close();
   }
+}
+
+// Offline: nach dem ersten Besuch muss alles ohne Netz funktionieren.
+{
+  const context = await browser.newContext();
+  const page = await context.newPage();
+  await page.goto(basis);
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) await new Promise((r) => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true }));
+  });
+  await context.setOffline(true);
+  await page.reload();
+  for (const pfad of ['', 'rassen/beagle', 'erste-hilfe']) {
+    await page.goto(`${basis}#/${pfad}`);
+    await page.locator('h1').waitFor({ timeout: 5000 }).catch(() => fehler.push(`offline: ${pfad} lädt nicht`));
+  }
+  await page.goto(`${basis}#/rassen/beagle`);
+  pruefe(await page.locator('figure img').evaluate((i) => i.decode().then(() => i.naturalWidth > 0, () => false)), 'offline: Foto fehlt');
+  const manifest = await (await context.newCDPSession(page)).send('Page.getAppManifest');
+  pruefe(!manifest.errors.length, `Manifest: ${manifest.errors.map((e) => e.message)}`);
+  await context.close();
 }
 
 await browser.close();
