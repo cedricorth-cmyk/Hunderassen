@@ -6,7 +6,7 @@ export function Bild({ rasse, verdeckt = false, nachweis = false }: { rasse: Bre
   const b = rasse.bild;
   return (
     <figure>
-      <img src={bildUrl(rasse)} alt={verdeckt ? 'Gesuchte Hunderasse' : b ? rasse.name : `Platzhalter für ${rasse.name}`} width="800" height="600" loading="lazy" />
+      <img src={bildUrl(rasse)} alt={verdeckt ? 'Gesuchte Hunderasse' : b ? rasse.name : `Platzhalter für ${rasse.name}`} width="800" height="600" loading="lazy" style={{ objectPosition: rasse.fokus }} />
       {nachweis && b && (
         <figcaption>
           Foto: {b.author} · {b.licenseUrl ? <a href={b.licenseUrl}>{b.license}</a> : b.license} · <a href={b.source}>Wikimedia Commons</a> (verkleinert)
@@ -63,6 +63,10 @@ export function Werte({ rasse }: { rasse: Breed }) {
       ))}
     </dl>
   );
+}
+
+export function AuflagenHinweis() {
+  return <p className="hinweis">⚖️ Für diese Rasse gelten in vielen Bundesländern, Kantonen oder Ländern besondere Auflagen oder Verbote, teils auch ein Einfuhrverbot. Vor der Anschaffung unbedingt bei der Gemeinde erkundigen.</p>;
 }
 
 export function TierarztHinweis() {

@@ -13,17 +13,22 @@ import Futter from './pages/Futter';
 import Quiz from './pages/Quiz';
 import Quellen from './pages/Quellen';
 import NotFound from './pages/NotFound';
+import Ratgeber from './pages/Ratgeber';
+import { ratgeber } from './data/ratgeber';
 
 const nav: [string, string][] = [
   ['/', 'Start'],
   ['/rassen', 'Lexikon'],
+  ['/vergleich', 'Vergleich'],
+  ['/favoriten', 'Favoriten'],
   ['/geschichte', 'Geschichte'],
   ['/test-typ', 'Welcher Hund bist du?'],
   ['/test-passend', 'Welcher passt zu dir?'],
-  ['/vergleich', 'Vergleich'],
-  ['/favoriten', 'Favoriten'],
-  ['/futter', 'Giftiges Futter'],
   ['/quiz', 'Quiz'],
+  ['/erster-hund', 'Der erste Hund'],
+  ['/tierschutz', 'Mischlinge und Tierschutz'],
+  ['/erste-hilfe', 'Erste Hilfe'],
+  ['/futter', 'Giftiges Futter'],
 ];
 
 export default function App() {
@@ -84,6 +89,9 @@ export default function App() {
           <Route path="/futter" element={<Futter />} />
           <Route path="/quiz" element={<Quiz />} />
           <Route path="/quellen" element={<Quellen />} />
+          {ratgeber.map((r) => (
+            <Route key={r.pfad} path={r.pfad} element={<Ratgeber key={r.pfad} seite={r} />} />
+          ))}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

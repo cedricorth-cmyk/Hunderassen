@@ -11,7 +11,7 @@ const fehler = [];
 const pruefe = (bedingung, text) => bedingung || fehler.push(text);
 mkdirSync('screenshots', { recursive: true });
 
-const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
+const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'erster-hund', 'tierschutz', 'erste-hilfe',  'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
 const browser = await chromium.launch();
 
 for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desktop', { width: 1280, height: 900 }]]) {
@@ -82,7 +82,7 @@ for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desk
 
     // Suche, Filter, Favoriten, Menü, Farbmodus
     await geh('rassen');
-    await page.getByRole('searchbox').fill('schaefer');
+    await page.getByRole('searchbox').fill('deutscher schaefer');
     pruefe((await page.locator('.karte').count()) === 1, `${wo()} Suche falsch`);
     await page.getByRole('button', { name: /als Favorit/ }).click();
     await geh('favoriten');

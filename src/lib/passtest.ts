@@ -48,6 +48,7 @@ export function hinweise(b: Breed, a: Angaben): string[] {
   if (a.wohnen === 'wohnung' && w.wohnung <= 2) h.push('In einer Wohnung nur eingeschränkt gut aufgehoben.');
   if (a.erfahrung === 'keine' && w.anfaenger <= 2) h.push('Für Anfänger anspruchsvoll – Hundeschule dringend empfohlen.');
   if (a.kinder === 'klein') h.push('Kinder und Hund nie unbeaufsichtigt lassen.');
+  if (b.auflagen) h.push('Je nach Wohnort gelten Auflagen oder Verbote – vorher bei der Gemeinde erkundigen.');
   if (b.gesundheit.some((g) => /brachy|kurzen Kopf/i.test(g))) h.push('Kurzköpfige Rasse: Atemprobleme möglich. Auf verantwortungsvolle Zucht achten.');
   if (w.pflege >= 4) h.push('Hoher Aufwand für die Fellpflege.');
   if (b.lebenserwartung.median !== null && b.lebenserwartung.median < 10.5) h.push('Vergleichsweise kurze Lebenserwartung.');

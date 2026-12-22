@@ -1494,7 +1494,7 @@
   "id": "collie",
   "name": "Collie (Langhaar)",
   "groesse": "gross",
-  "fci": null,
+  "fci": 156,
   "land": "Großbritannien (Schottland)",
   "lebenserwartung": {
    "median": 13.3,
@@ -1526,8 +1526,8 @@
    "MDR1-Defekt (Arzneimittelempfindlichkeit)"
   ],
   "quelle": {
-   "titel": "Collie (Hunderasse)",
-   "url": "https://de.wikipedia.org/w/index.php?oldid=273027093"
+   "titel": "Langhaarcollie",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272804516"
   },
   "bild": null
  },
@@ -1568,6 +1568,991 @@
   "quelle": {
    "titel": "Irish Red Setter",
    "url": "https://de.wikipedia.org/w/index.php?oldid=249928716"
+  },
+  "bild": null
+ },
+ {
+  "id": "rhodesian-ridgeback",
+  "name": "Rhodesian Ridgeback",
+  "groesse": "gross",
+  "fci": 146,
+  "land": "Südliches Afrika",
+  "lebenserwartung": {
+   "median": 12.0,
+   "ci": "11,9–12,2",
+   "studienname": "Rhodesian Ridgeback"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 1,
+   "familie": 4,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Die einzige anerkannte Rasse aus dem südlichen Afrika. Sie geht auf Hunde der Kapkolonie zurück, darunter die der Khoikhoi mit dem gegenläufigen Haarstreifen (Ridge).",
+  "aufgabe": "Farmen bewachen und Großwild aufspüren.",
+  "charakter": "Würdevoll, intelligent und Fremden gegenüber zurückhaltend.",
+  "mag": [
+   "Lange Strecken",
+   "Fährtenarbeit",
+   "Sonnige Liegeplätze"
+  ],
+  "magNicht": [
+   "Grobheit",
+   "Unterforderung"
+  ],
+  "pflege": "Kurzes Fell, sehr pflegeleicht.",
+  "bewegung": "Viel und ausdauernd.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Rhodesian Ridgeback",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269717728"
+  },
+  "bild": null
+ },
+ {
+  "id": "sheltie",
+  "name": "Shetland Sheepdog",
+  "groesse": "klein",
+  "fci": 88,
+  "land": "Großbritannien (Schottland)",
+  "lebenserwartung": {
+   "median": 13.4,
+   "ci": "13,1–13,6",
+   "studienname": "Shetland Sheepdog"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 4,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Von den Shetlandinseln; entstanden aus dem Langhaarcollie, gekreuzt mit kleinen Hunden der Wikinger aus Norwegen.",
+  "aufgabe": "Hüte- und Begleithund.",
+  "charakter": "Wachsam, sanft, intelligent und lebhaft; Fremden gegenüber reserviert.",
+  "mag": [
+   "Agility",
+   "Tricks lernen",
+   "Familie"
+  ],
+  "magNicht": [
+   "Lärm",
+   "Aufdringliche Fremde"
+  ],
+  "pflege": "Üppiges Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Viel, gern Hundesport.",
+  "gesundheit": [
+   "MDR1-Defekt (Arzneimittelempfindlichkeit)"
+  ],
+  "quelle": {
+   "titel": "Shetland Sheepdog",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271260460"
+  },
+  "bild": null
+ },
+ {
+  "id": "bearded-collie",
+  "name": "Bearded Collie",
+  "groesse": "mittel",
+  "fci": 271,
+  "land": "Großbritannien (Schottland)",
+  "lebenserwartung": {
+   "median": 13.9,
+   "ci": "13,7–14,0",
+   "studienname": "Bearded Collie"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 5,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 3,
+   "haaren": 4,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Gehört zur großen Collie-Familie; in alten Schriften als Treiberhund der großen Viehtriebe beschrieben.",
+  "aufgabe": "Vieh hüten und treiben.",
+  "charakter": "Aufmerksam, lebhaft, selbstsicher und aktiv.",
+  "mag": [
+   "Toben",
+   "Aufgaben",
+   "Draußen sein"
+  ],
+  "magNicht": [
+   "Langeweile",
+   "Verfilzungen"
+  ],
+  "pflege": "Langes Fell gründlich und oft bürsten.",
+  "bewegung": "Viel.",
+  "gesundheit": [
+   "MDR1-Defekt",
+   "Katarakt",
+   "Netzhautschwund"
+  ],
+  "quelle": {
+   "titel": "Bearded Collie",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270701369"
+  },
+  "bild": null
+ },
+ {
+  "id": "flat-coated-retriever",
+  "name": "Flat Coated Retriever",
+  "groesse": "gross",
+  "fci": 121,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 11.7,
+   "ci": "11,5–11,9",
+   "studienname": "Flat Coated Retriever"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 2,
+   "haaren": 3,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Im 19. Jahrhundert in England aus dem Wavy Coated Retriever, Settern und collieartigen Hunden entstanden.",
+  "aufgabe": "Apportieren in jedem Gelände.",
+  "charakter": "Sanft, gelehrig und bei genug Beschäftigung ruhig.",
+  "mag": [
+   "Apportieren",
+   "Wasser"
+  ],
+  "magNicht": [
+   "Untätigkeit",
+   "Alleinsein"
+  ],
+  "pflege": "Mittellanges Fell regelmäßig bürsten.",
+  "bewegung": "Viel, mit Apportierarbeit.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Flat Coated Retriever",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=260554849"
+  },
+  "bild": null
+ },
+ {
+  "id": "boston-terrier",
+  "name": "Boston Terrier",
+  "groesse": "klein",
+  "fci": 140,
+  "land": "USA",
+  "lebenserwartung": {
+   "median": 11.8,
+   "ci": "11,0–12,2",
+   "studienname": "Boston Terrier"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "In den 1870er Jahren in den USA aus Bulldog und dem ausgestorbenen Weißen Englischen Terrier gezüchtet.",
+  "aufgabe": "Begleithund.",
+  "charakter": "Freundlich, lebhaft und intelligent.",
+  "mag": [
+   "Spielen",
+   "Nähe zu Menschen"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Überanstrengung"
+  ],
+  "pflege": "Kurzes Fell, wenig Aufwand.",
+  "bewegung": "Moderat, bei Wärme schonen.",
+  "gesundheit": [
+   "Brachyzephalie (Kurzköpfigkeit) mit möglichen Atemproblemen"
+  ],
+  "quelle": {
+   "titel": "Boston Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269462039"
+  },
+  "bild": null
+ },
+ {
+  "id": "bichon-frise",
+  "name": "Bichon Frisé",
+  "groesse": "klein",
+  "fci": 215,
+  "land": "Frankreich / Belgien",
+  "lebenserwartung": {
+   "median": 12.5,
+   "ci": "12,3–12,7",
+   "studienname": "Bichon Frise"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 5,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 1,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Stammt vermutlich von den Kanarischen Inseln und kam im 14. Jahrhundert auf das europäische Festland.",
+  "aufgabe": "Gesellschaftshund.",
+  "charakter": "Temperamentvoll, lernfreudig, geduldig und wachsam.",
+  "mag": [
+   "Gesellschaft",
+   "Kleine Kunststücke"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Verfilzungen"
+  ],
+  "pflege": "Lockiges Fell täglich kämmen und scheren lassen.",
+  "bewegung": "Mäßig.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Bichon Frisé",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=263747178"
+  },
+  "bild": null
+ },
+ {
+  "id": "pekingese",
+  "name": "Pekingese",
+  "groesse": "klein",
+  "fci": 207,
+  "land": "China",
+  "lebenserwartung": {
+   "median": 13.3,
+   "ci": "13,0–13,8",
+   "studienname": "Pekingese"
+  },
+  "werte": {
+   "energie": 1,
+   "pflege": 4,
+   "familie": 3,
+   "anfaenger": 3,
+   "wohnung": 5,
+   "haaren": 3,
+   "wachsamkeit": 4
+  },
+  "herkunft": "War im Kaiserreich China als Palasthund dem Kaiserhaus vorbehalten.",
+  "aufgabe": "Palasthund.",
+  "charakter": "Selbstbewusst, wachsam, mutig und anhänglich.",
+  "mag": [
+   "Ruhe",
+   "Seine Vertrauten"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Anstrengung"
+  ],
+  "pflege": "Langes Fell oft bürsten; Augen pflegen.",
+  "bewegung": "Kurze, ruhige Runden.",
+  "gesundheit": [
+   "Brachyzephalie mit Atemnot"
+  ],
+  "quelle": {
+   "titel": "Pekingese",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=250211779"
+  },
+  "bild": null
+ },
+ {
+  "id": "shih-tzu",
+  "name": "Shih Tzu",
+  "groesse": "klein",
+  "fci": 208,
+  "land": "Tibet",
+  "lebenserwartung": {
+   "median": 12.8,
+   "ci": "12,6–12,9",
+   "studienname": "Shih Tzu"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 5,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Soll schon im 7. Jahrhundert in tibetischen Klöstern gelebt haben; kam im 17. Jahrhundert als Tribut nach China.",
+  "aufgabe": "Kloster- und Palasthund.",
+  "charakter": "Anhänglich, fröhlich und selbstbewusst.",
+  "mag": [
+   "Schoß und Nähe",
+   "Ruhige Spiele"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Ziepende Verfilzungen"
+  ],
+  "pflege": "Langes Fell täglich pflegen oder kürzen.",
+  "bewegung": "Mäßig.",
+  "gesundheit": [
+   "Brachyzephalie (Kurzköpfigkeit)"
+  ],
+  "quelle": {
+   "titel": "Shih Tzu",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=259458211"
+  },
+  "bild": null
+ },
+ {
+  "id": "chow-chow",
+  "name": "Chow-Chow",
+  "groesse": "mittel",
+  "fci": 205,
+  "land": "China",
+  "lebenserwartung": {
+   "median": 12.1,
+   "ci": "11,7–12,5",
+   "studienname": "Chow Chow"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 4,
+   "familie": 2,
+   "anfaenger": 2,
+   "wohnung": 3,
+   "haaren": 4,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Urtümlicher Gebrauchshund vom Spitztyp, der vermutlich über Sibirien und die Mongolei nach China kam.",
+  "aufgabe": "Wach- und Gebrauchshund.",
+  "charakter": "Ruhig, selbstbewusst, treu und Fremden gegenüber distanziert.",
+  "mag": [
+   "Ruhe",
+   "Kühle Plätze"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Bedrängt werden"
+  ],
+  "pflege": "Dichtes Fell oft bürsten.",
+  "bewegung": "Gemäßigt.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Chow-Chow",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=265571241"
+  },
+  "bild": null
+ },
+ {
+  "id": "basset-hound",
+  "name": "Basset Hound",
+  "groesse": "mittel",
+  "fci": 163,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 12.5,
+   "ci": "12,2–12,7",
+   "studienname": "Basset Hound"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Soll von der französischen Rasse Basset d’Artois abstammen; die systematische Zucht begann im 19. Jahrhundert.",
+  "aufgabe": "Niederwild mit der Nase verfolgen.",
+  "charakter": "Sanft, gutmütig, manchmal eigensinnig.",
+  "mag": [
+   "Schnüffeln",
+   "Gesellschaft"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Treppen und Sprünge"
+  ],
+  "pflege": "Ohren und Hautfalten kontrollieren.",
+  "bewegung": "Ruhige, lange Schnüffelrunden.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Basset Hound",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269689478"
+  },
+  "bild": null
+ },
+ {
+  "id": "greyhound",
+  "name": "Greyhound",
+  "groesse": "gross",
+  "fci": 158,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 11.5,
+   "ci": "11,4–11,6",
+   "studienname": "Greyhound"
+  },
+  "werte": {
+   "energie": 3,
+   "pflege": 1,
+   "familie": 5,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 1,
+   "wachsamkeit": 1
+  },
+  "herkunft": "Die Vorfahren kamen vermutlich mit den Kelten auf die britischen Inseln; später wurden auch spanische Windhunde eingekreuzt.",
+  "aufgabe": "Niederwild auf Sicht jagen.",
+  "charakter": "Sanft und ruhig im Haus, schnell im Lauf.",
+  "mag": [
+   "Sprinten",
+   "Weiche Liegeplätze"
+  ],
+  "magNicht": [
+   "Kälte",
+   "Grobheit"
+  ],
+  "pflege": "Sehr wenig Fellpflege.",
+  "bewegung": "Spaziergänge und gesicherter Freilauf.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Greyhound (Hunderasse)",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=229047652"
+  },
+  "bild": null
+ },
+ {
+  "id": "afghanischer-windhund",
+  "name": "Afghanischer Windhund",
+  "groesse": "gross",
+  "fci": 228,
+  "land": "Afghanistan",
+  "lebenserwartung": {
+   "median": 11.1,
+   "ci": "10,5–11,8",
+   "studienname": "Afghan Hound"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 5,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 2,
+   "haaren": 1,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Ursprüngliche Windhundrasse aus dem Hochland des Hindukusch; die genaue Herkunft ist schlecht belegt.",
+  "aufgabe": "Jagdhund der Nomaden.",
+  "charakter": "Im Haus sanft und ruhig, draußen mit Jagdleidenschaft.",
+  "mag": [
+   "Rennen im Gehege",
+   "Ruhe"
+  ],
+  "magNicht": [
+   "Ableinen im Wald",
+   "Drill"
+  ],
+  "pflege": "Sehr aufwendige Fellpflege.",
+  "bewegung": "Viel, nur gesichert frei laufen lassen.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Afghanischer Windhund",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=264252334"
+  },
+  "bild": null
+ },
+ {
+  "id": "alaskan-malamute",
+  "name": "Alaskan Malamute",
+  "groesse": "gross",
+  "fci": 243,
+  "land": "USA (Alaska)",
+  "lebenserwartung": {
+   "median": 11.3,
+   "ci": "11,1–11,8",
+   "studienname": "Alaskan Malamute"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 4,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 1,
+   "haaren": 5,
+   "wachsamkeit": 2
+  },
+  "herkunft": "Sehr alte arktische Rasse, seit über 2000 Jahren Zughund; benannt nach einem Inuit-Stamm. Reinzucht ab 1926.",
+  "aufgabe": "Lasten und Schlitten ziehen.",
+  "charakter": "Anhänglich, freundlich, verspielt und würdevoll.",
+  "mag": [
+   "Ziehen",
+   "Schnee und Kälte"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Stillsitzen"
+  ],
+  "pflege": "Dichtes Fell oft bürsten.",
+  "bewegung": "Sehr viel, am besten Zugsport.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Alaskan Malamute",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=256044715"
+  },
+  "bild": null
+ },
+ {
+  "id": "schnauzer",
+  "name": "Schnauzer",
+  "groesse": "mittel",
+  "fci": 181,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 13.0,
+   "ci": "12,7–13,2",
+   "studienname": "Standard Schnauzer"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Rauhaariger Verwandter der Pinscher, ursprünglich aus Württemberg. Es gibt ihn als Zwerg-, Mittel- und Riesenschnauzer.",
+  "aufgabe": "Ratten in Ställen fangen, Höfe und Fuhrwerke bewachen.",
+  "charakter": "Mutig, wendig, ausdauernd und wachsam.",
+  "mag": [
+   "Aufgaben",
+   "Mitkommen"
+  ],
+  "magNicht": [
+   "Langeweile"
+  ],
+  "pflege": "Rauhaar regelmäßig trimmen.",
+  "bewegung": "Viel.",
+  "gesundheit": [
+   "Hüftdysplasie"
+  ],
+  "quelle": {
+   "titel": "Schnauzer",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272159025"
+  },
+  "bild": null
+ },
+ {
+  "id": "airedale-terrier",
+  "name": "Airedale Terrier",
+  "groesse": "gross",
+  "fci": 7,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 12.0,
+   "ci": "11,8–12,3",
+   "studienname": "Airedale Terrier"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 3,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Mitte des 19. Jahrhunderts vermutlich im Tal des Flusses Aire aus Otterhund und Terrier gezüchtet.",
+  "aufgabe": "Fischotter jagen, vielseitiger Gebrauchshund.",
+  "charakter": "Lernfreudig, lebhaft und freundlich.",
+  "mag": [
+   "Wasser",
+   "Such- und Denkspiele"
+  ],
+  "magNicht": [
+   "Eintönigkeit"
+  ],
+  "pflege": "Rauhaar trimmen lassen.",
+  "bewegung": "Viel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Airedale Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270586428"
+  },
+  "bild": null
+ },
+ {
+  "id": "bullterrier",
+  "name": "Bullterrier",
+  "groesse": "mittel",
+  "fci": 11,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 12.0,
+   "ci": "11,9–12,2",
+   "studienname": "Bull Terrier"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 1,
+   "familie": 4,
+   "anfaenger": 2,
+   "wohnung": 3,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "In Mittelengland ursprünglich für die damals üblichen Tierkämpfe gezüchtet; heute verlangt die Zucht ein freundliches, ausgeglichenes Wesen.",
+  "aufgabe": "Früher in Tierkämpfen eingesetzt.",
+  "charakter": "Eigensinnig und tapfer, dabei freundlich zu Menschen.",
+  "mag": [
+   "Spielen",
+   "Kuscheln"
+  ],
+  "magNicht": [
+   "Inkonsequenz",
+   "Langeweile"
+  ],
+  "pflege": "Kurzes Fell, sehr pflegeleicht.",
+  "bewegung": "Viel, mit guter Erziehung.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Bullterrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=268947363"
+  },
+  "bild": null,
+  "auflagen": true
+ },
+ {
+  "id": "staffordshire-bullterrier",
+  "name": "Staffordshire Bullterrier",
+  "groesse": "mittel",
+  "fci": 76,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 12.0,
+   "ci": "12,0–12,1",
+   "studienname": "Staffordshire Bull Terrier"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 1,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Kleine, kräftige Hunde der Bergleute in Mittelengland, anfangs zum Töten von Ratten gehalten.",
+  "aufgabe": "Ratten vernichten.",
+  "charakter": "Mutig, intelligent und liebevoll, besonders zu Kindern.",
+  "mag": [
+   "Körperkontakt",
+   "Zerrspiele"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Grobheit"
+  ],
+  "pflege": "Kurzes Fell, sehr pflegeleicht.",
+  "bewegung": "Viel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Staffordshire Bullterrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=263166241"
+  },
+  "bild": null,
+  "auflagen": true
+ },
+ {
+  "id": "leonberger",
+  "name": "Leonberger",
+  "groesse": "gross",
+  "fci": 145,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": 10.0,
+   "ci": "9,5–10,3",
+   "studienname": "Leonberger"
+  },
+  "werte": {
+   "energie": 2,
+   "pflege": 3,
+   "familie": 5,
+   "anfaenger": 4,
+   "wohnung": 1,
+   "haaren": 4,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Ab den 1830er Jahren von Heinrich Essig in Leonberg aus Neufundländer, Bernhardiner und Pyrenäenberghund gezüchtet.",
+  "aufgabe": "Begleit- und Familienhund.",
+  "charakter": "Selbstsicher, gelassen und gelehrig.",
+  "mag": [
+   "Schwimmen",
+   "Familie"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Treppen"
+  ],
+  "pflege": "Langes Fell oft bürsten.",
+  "bewegung": "Gleichmäßig, gern Wasser.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Leonberger",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=272068673"
+  },
+  "bild": null
+ },
+ {
+  "id": "hovawart",
+  "name": "Hovawart",
+  "groesse": "gross",
+  "fci": 190,
+  "land": "Deutschland",
+  "lebenserwartung": {
+   "median": null,
+   "ci": null,
+   "studienname": null
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 2,
+   "haaren": 3,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Der Name bedeutet „Hofwächter“ und taucht schon in mittelalterlichen Rechtstexten auf.",
+  "aufgabe": "Haus und Hof bewachen.",
+  "charakter": "Starke Persönlichkeit: wachsam, anhänglich und sensibel.",
+  "mag": [
+   "Gemeinsame Arbeit",
+   "Fährten"
+  ],
+  "magNicht": [
+   "Alleinsein",
+   "Inkonsequenz"
+  ],
+  "pflege": "Regelmäßig bürsten.",
+  "bewegung": "Viel, mit anspruchsvoller Beschäftigung.",
+  "gesundheit": [
+   "Hüftgelenkdysplasie",
+   "Katarakt"
+  ],
+  "quelle": {
+   "titel": "Hovawart",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=269702683"
+  },
+  "bild": null
+ },
+ {
+  "id": "briard",
+  "name": "Briard",
+  "groesse": "gross",
+  "fci": 113,
+  "land": "Frankreich",
+  "lebenserwartung": {
+   "median": 12.6,
+   "ci": "11,3–13,4",
+   "studienname": "Briard"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 5,
+   "familie": 3,
+   "anfaenger": 2,
+   "wohnung": 3,
+   "haaren": 4,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Stammt von Hof- und Bauernhunden des französischen Flachlands ab, vermutlich aus Barbet und Picard. Erstmals 1758 erwähnt.",
+  "aufgabe": "Schafherden hüten und bewachen.",
+  "charakter": "Temperamentvoll, sehr intelligent und wachsam.",
+  "mag": [
+   "Aufgaben",
+   "Seine Familie"
+  ],
+  "magNicht": [
+   "Harte Hand",
+   "Verfilzungen"
+  ],
+  "pflege": "Langes Fell gründlich und oft bürsten.",
+  "bewegung": "Viel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Briard",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=262647853"
+  },
+  "bild": null
+ },
+ {
+  "id": "belgischer-schaeferhund",
+  "name": "Belgischer Schäferhund",
+  "groesse": "gross",
+  "fci": 15,
+  "land": "Belgien",
+  "lebenserwartung": {
+   "median": 12.0,
+   "ci": "11,5–12,6",
+   "studienname": "Belgian Malenois"
+  },
+  "werte": {
+   "energie": 5,
+   "pflege": 3,
+   "familie": 3,
+   "anfaenger": 1,
+   "wohnung": 1,
+   "haaren": 3,
+   "wachsamkeit": 5
+  },
+  "herkunft": "Ende des 19. Jahrhunderts aus belgischen Arbeitshunden hervorgegangen; 1891 wurde der Rasseclub gegründet. Vier Typen, darunter der Malinois.",
+  "aufgabe": "Schafe hüten, heute oft Diensthund.",
+  "charakter": "Sehr arbeitsfreudig, reaktionsschnell und wachsam.",
+  "mag": [
+   "Anspruchsvolles Training",
+   "Suchen"
+  ],
+  "magNicht": [
+   "Unterforderung",
+   "Hektische Haushalte"
+  ],
+  "pflege": "Je nach Typ wenig bis viel.",
+  "bewegung": "Sehr viel, für erfahrene Halter.",
+  "gesundheit": [
+   "Epilepsie",
+   "Ellbogendysplasie"
+  ],
+  "quelle": {
+   "titel": "Belgischer Schäferhund",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=267707691"
+  },
+  "bild": null
+ },
+ {
+  "id": "englische-bulldogge",
+  "name": "Englische Bulldogge",
+  "groesse": "mittel",
+  "fci": 149,
+  "land": "Großbritannien",
+  "lebenserwartung": {
+   "median": 9.8,
+   "ci": "9,7–10,0",
+   "studienname": "Bulldog"
+  },
+  "werte": {
+   "energie": 1,
+   "pflege": 2,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Seit dem 13. Jahrhundert erwähnt; früher für Kämpfe gegen Bullen eingesetzt.",
+  "aufgabe": "Früher Bullbaiting, heute Begleithund.",
+  "charakter": "Aufmerksam, loyal und liebenswürdig.",
+  "mag": [
+   "Ruhe",
+   "Nähe"
+  ],
+  "magNicht": [
+   "Hitze",
+   "Anstrengung"
+  ],
+  "pflege": "Hautfalten sorgfältig reinigen.",
+  "bewegung": "Kurze, ruhige Runden.",
+  "gesundheit": [
+   "Brachyzephalie (Kurzköpfigkeit) mit möglichen Atemproblemen"
+  ],
+  "quelle": {
+   "titel": "Englische Bulldogge",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=270352293"
+  },
+  "bild": null
+ },
+ {
+  "id": "cairn-terrier",
+  "name": "Cairn Terrier",
+  "groesse": "klein",
+  "fci": 4,
+  "land": "Großbritannien (Schottland)",
+  "lebenserwartung": {
+   "median": 14.0,
+   "ci": "13,8–14,3",
+   "studienname": "Cairn Terrier"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 3,
+   "wohnung": 4,
+   "haaren": 2,
+   "wachsamkeit": 3
+  },
+  "herkunft": "Vorfahren waren schottische Jagdterrier für Fuchs und Dachs; der Name kommt vom gälischen Wort für Steinhaufen.",
+  "aufgabe": "Ratten, Fuchs und Dachs jagen.",
+  "charakter": "Freundlich, temperamentvoll, selbstsicher und furchtlos.",
+  "mag": [
+   "Buddeln",
+   "Stöbern"
+  ],
+  "magNicht": [
+   "Stillsitzen"
+  ],
+  "pflege": "Rauhaar bürsten und von Hand trimmen.",
+  "bewegung": "Mittel bis viel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Cairn Terrier",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=238739896"
+  },
+  "bild": null
+ },
+ {
+  "id": "papillon",
+  "name": "Papillon",
+  "groesse": "klein",
+  "fci": 77,
+  "land": "Frankreich / Belgien",
+  "lebenserwartung": {
+   "median": 14.5,
+   "ci": "14,1–14,9",
+   "studienname": "Papillon"
+  },
+  "werte": {
+   "energie": 4,
+   "pflege": 3,
+   "familie": 4,
+   "anfaenger": 4,
+   "wohnung": 5,
+   "haaren": 2,
+   "wachsamkeit": 4
+  },
+  "herkunft": "Zwergspaniel, dessen Typ schon auf alten Gemälden zu sehen ist; erster Standard 1905. „Papillon“ (Schmetterling) heißt die stehohrige Form.",
+  "aufgabe": "Gesellschaftshund am Hof.",
+  "charakter": "Lebhaft, anhänglich und aufgeweckt.",
+  "mag": [
+   "Spielen",
+   "Lernen",
+   "Schoß"
+  ],
+  "magNicht": [
+   "Grobes Anfassen",
+   "Alleinsein"
+  ],
+  "pflege": "Seidiges Fell mehrmals pro Woche bürsten.",
+  "bewegung": "Mittel.",
+  "gesundheit": [],
+  "quelle": {
+   "titel": "Kontinentaler Zwergspaniel",
+   "url": "https://de.wikipedia.org/w/index.php?oldid=271259873"
   },
   "bild": null
  }

@@ -70,3 +70,8 @@ thead th { width:28%; }
 @media (prefers-reduced-motion:no-preference) { .karte { transition:transform .15s; } .karte:hover { transform:translateY(-3px); } }
 .titel { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; }
 .titel h1 { margin:.5rem 0; }
+
+.checkliste { list-style:none; padding:0; }
+.checkliste .haken { align-items:flex-start; }
+.checkliste input { margin-top:.4rem; }
+.checkliste input:checked + span { text-decoration:line-through; color:var(--leise); }

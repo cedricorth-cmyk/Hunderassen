@@ -1,6 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { byId, groesseText, lebensText } from '../lib/breeds';
-import { Bild, FavKnopf, TierarztHinweis, Werte } from '../components/ui';
+import { Bild, AuflagenHinweis, FavKnopf, TierarztHinweis, Werte } from '../components/ui';
 import NotFound from './NotFound';
 
 export const studie = 'https://www.nature.com/articles/s41598-023-50458-w';
@@ -21,6 +21,7 @@ export default function Detail() {
       <p>
         {groesseText[b.groesse]} · {b.land} {b.fci !== null && `· FCI-Standard Nr. ${b.fci}`}
       </p>
+      {b.auflagen && <AuflagenHinweis />}
       <div className="zwei">
         <Bild rasse={b} nachweis />
         <section>
