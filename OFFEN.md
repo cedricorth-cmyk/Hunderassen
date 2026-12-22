@@ -1,7 +1,7 @@
 # Offen
 
-## Fotos werden noch nachgeladen
-Wikimedia erlaubt aus der Bauumgebung nur wenige Downloads je 10 Minuten. Rassen ohne Foto zeigen den Platzhalter. Stand und Quellen der fehlenden Bilder: `scripts/bilder-offen.json`. Nachladen: `python3 scripts/fetch_bilder.py --warten`.
+## 20 Fotos fehlen
+Stand 2026-12-22: 40 von 60 Rassen haben ein Foto. Der Bildserver von Wikimedia hat weitere Downloads aus der Bauumgebung mit HTTP 429 (Limit) abgelehnt; die letzten Läufe brachten nichts Neues. Rassen ohne Foto zeigen den Platzhalter. Quellen der fehlenden Bilder: `scripts/bilder-offen.json`. Später nachladen: `python3 scripts/fetch_bilder.py --warten`, danach jedes Foto ansehen.
 
 ## Nicht fachlich geprüft
 - Bewertungspunkte, Vorlieben, Pflege, Bewegung und die Logik beider Tests sind Einschätzungen, keine geprüften Fakten.
