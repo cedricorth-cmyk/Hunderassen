@@ -26,7 +26,7 @@ button,.knopf { display:inline-block; cursor:pointer; border:2px solid var(--akz
 .held h1 { font-size:clamp(1.8rem,6vw,3rem); margin:0; }
 .held .knoepfe { justify-content:center; }
 figure { margin:0; }
-img { width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:1rem; display:block; background:var(--rand); }
+img { width:100%; height:auto; aspect-ratio:4/3; object-position:50% 25%; object-fit:cover; border-radius:1rem; display:block; background:var(--rand); }
 figcaption { font-size:.75rem; font-weight:400; color:var(--leise); }
 .tages,.zwei { display:grid; gap:1.5rem; grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr)); align-items:start; }
 .raster { list-style:none; padding:0; display:grid; gap:1rem; grid-template-columns:repeat(auto-fill,minmax(min(15rem,100%),1fr)); }

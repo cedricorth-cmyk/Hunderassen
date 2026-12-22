@@ -286,7 +286,12 @@
    "titel": "Dackel",
    "url": "https://de.wikipedia.org/w/index.php?oldid=273161296"
   },
-  "bild": null
+  "bild": {
+   "author": "Toschka at de.wikipedia",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Kurzhaardackel.jpg"
+  }
  },
  {
   "id": "franzoesische-bulldogge",
@@ -328,7 +333,12 @@
    "titel": "Französische Bulldogge",
    "url": "https://de.wikipedia.org/w/index.php?oldid=268946905"
   },
-  "bild": null
+  "bild": {
+   "author": "Kora27",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hund_2H1A4842WI.jpg"
+  }
  },
  {
   "id": "chihuahua",
@@ -370,7 +380,12 @@
    "titel": "Chihuahua (Hunderasse)",
    "url": "https://de.wikipedia.org/w/index.php?oldid=261648179"
   },
-  "bild": null
+  "bild": {
+   "author": "Tatiana Borisova",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chihuahuasmoothcoat.jpg"
+  }
  },
  {
   "id": "border-collie",
@@ -414,7 +429,12 @@
    "titel": "Border Collie",
    "url": "https://de.wikipedia.org/w/index.php?oldid=271167448"
   },
-  "bild": null
+  "bild": {
+   "author": "René Gómez",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:BC_R%C3%BCde.jpg"
+  }
  },
  {
   "id": "australian-shepherd",
@@ -459,7 +479,12 @@
    "titel": "Australian Shepherd",
    "url": "https://de.wikipedia.org/w/index.php?oldid=272430814"
   },
-  "bild": null
+  "bild": {
+   "author": "Martin Voss",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
+  }
  },
  {
   "id": "berner-sennenhund",

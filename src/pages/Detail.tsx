@@ -79,7 +79,7 @@ export default function Detail() {
           <a href={b.quelle.url}>Wikipedia: {b.quelle.titel}</a> (Herkunft, Charakter, Gesundheit; CC BY-SA 4.0)
         </li>
         <li>
-          <a href={studie}>McMillan et al. 2024, Scientific Reports</a> (Lebensdauer von Hunden in Großbritannien, Eintrag „{l.studienname}“)
+          <a href={studie}>McMillan et al. 2024, Scientific Reports</a> (Lebensdauer von Hunden in Großbritannien, {l.studienname ? `Eintrag „${l.studienname}“` : 'diese Rasse ist darin nicht aufgeführt'})
         </li>
       </ul>
     </article>

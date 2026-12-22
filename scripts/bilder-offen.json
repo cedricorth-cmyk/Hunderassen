@@ -1,39 +1,4 @@
 {
- "dackel": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kurzhaardackel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Toschka at de.wikipedia",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "source": "https://commons.wikimedia.org/wiki/File:Kurzhaardackel.jpg"
- },
- "franzoesische-bulldogge": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Hund_2H1A4842WI.jpg/960px-Hund_2H1A4842WI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Kora27",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Hund_2H1A4842WI.jpg"
- },
- "chihuahua": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/6/65/Chihuahuasmoothcoat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "Tatiana Borisova",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Chihuahuasmoothcoat.jpg"
- },
- "border-collie": {
-  "datei": "https://upload.wikimedia.org/wikipedia/commons/d/dd/BC_R%C3%BCde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "author": "René Gómez",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:BC_R%C3%BCde.jpg"
- },
- "australian-shepherd": {
-  "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Australian_Shepherd_Blue_Merle.jpg/960px-Australian_Shepherd_Blue_Merle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "author": "Martin Voss",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
- },
  "berner-sennenhund": {
   "datei": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg/960px-Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "author": "Pleple2000",

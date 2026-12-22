@@ -42,7 +42,7 @@ export const ratgeber: Ratgeber[] = [
         punkte: ['Ankommen lassen: wenig Besuch, fester Rückzugsort', 'Feste Zeiten für Futter, Spaziergang und Ruhe', 'Tierarztpraxis aussuchen und vorstellen', 'Kennzeichnen lassen (Chip) und in einem Haustierregister eintragen', 'Neue Eindrücke langsam und in kleinen Schritten'],
       },
       {
-        titel: 'Grundkommandos ohne Strafe',
+        titel: 'Grundkommandos ohne Strafe (Übungsschritte nicht fachlich geprüft)',
         punkte: [
           'Belohne erwünschtes Verhalten sofort, mit Futter, Spiel oder Lob.',
           'Sitz: Leckerli über die Nase nach hinten führen; sobald der Po den Boden berührt, belohnen.',
@@ -69,7 +69,7 @@ export const ratgeber: Ratgeber[] = [
         ],
       },
       {
-        titel: 'Mischlinge',
+        titel: 'Mischlinge (Einschätzung, nicht geprüft)',
         punkte: [
           'Bei Mischlingen lassen sich Größe und Wesen weniger sicher vorhersagen, vor allem bei Welpen.',
           'Bei erwachsenen Hunden siehst du, wie sie wirklich sind.',
@@ -82,7 +82,7 @@ export const ratgeber: Ratgeber[] = [
         punkte: ['Muttertier und Geschwister zeigen lassen', 'Alle Tiere wirken munter und aufgeschlossen', 'Alle Fragen werden beantwortet', 'Es wird über typische Eigenschaften der Rasse aufgeklärt', 'Es wird nach deinen Wohn- und Lebensbedingungen gefragt'],
       },
       {
-        titel: 'Vorsicht vor Welpenhandel',
+        titel: 'Vorsicht vor Welpenhandel (Einschätzung, nicht geprüft)',
         punkte: ['Misstrauisch bei Übergabe auf Parkplätzen, Zeitdruck, Schnäppchenpreisen oder fehlendem Muttertier.', 'Kaufe keinen Welpen aus Mitleid: Das hält das Geschäft am Laufen. Melde den Verdacht dem Veterinäramt.'],
       },
     ],
