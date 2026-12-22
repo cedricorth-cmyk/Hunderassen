@@ -1,7 +1,37 @@
 import { describe, expect, it } from 'vitest';
 import { breeds } from '../src/lib/breeds';
+import { kosten, menschenjahre } from '../src/lib/rechner';
+import { erzeugeMemory } from '../src/lib/memory';
 import { ratgeber } from '../src/data/ratgeber';
+import { namen } from '../src/data/namen';
 import { hinweise } from '../src/lib/passtest';
+
+describe('Rechner', () => {
+  it('rechnet das Hundealter nach Wang et al.', () => {
+    expect(menschenjahre(1)).toBe(31);
+    expect(Math.round(menschenjahre(4))).toBe(53);
+  });
+  it('rechnet die Kostenspanne nach', () => {
+    expect(kosten(0)).toEqual([530, 1270]);
+    expect(kosten(14)).toEqual([17330, 20170]);
+    expect(kosten(1, 10, 0)).toEqual([230 + 1320, 720 + 1470]);
+  });
+});
+
+describe('Memory und Namen', () => {
+  it('enthält jedes Foto genau zweimal', () => {
+    const karten = erzeugeMemory(breeds, 4);
+    const anzahl = new Map<string, number>();
+    for (const k of karten) anzahl.set(k.id, (anzahl.get(k.id) ?? 0) + 1);
+    expect(karten).toHaveLength(8);
+    expect([...anzahl.values()]).toEqual([2, 2, 2, 2]);
+    for (const k of karten) expect(k.bild).toBeTruthy();
+  });
+  it('hat keine doppelten Namen', () => {
+    const alle = [...namen.ruede, ...namen.huendin];
+    expect(new Set(alle).size).toBe(alle.length);
+  });
+});
 
 describe('Ratgeber und Suche', () => {
   it('nennt je Ratgeber Quellen; Erste Hilfe mit Tierarzthinweis', () => {

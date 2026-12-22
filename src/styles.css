@@ -75,3 +75,11 @@ thead th { width:28%; }
 .checkliste .haken { align-items:flex-start; }
 .checkliste input { margin-top:.4rem; }
 .checkliste input:checked + span { text-decoration:line-through; color:var(--leise); }
+.feld { display:flex; flex-direction:column; max-width:28rem; }
+input[type='number'] { padding:.4rem; border:2px solid var(--rand); border-radius:.6rem; background:var(--flaeche); color:var(--text); max-width:100%; }
+.gross { font-size:1.3rem; font-weight:700; }
+.chips { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; }
+.memory { list-style:none; padding:0; display:grid; gap:.5rem; grid-template-columns:repeat(3,1fr); max-width:36rem; }
+@media (min-width:600px) { .memory { grid-template-columns:repeat(4,1fr); } }
+.memory button { width:100%; aspect-ratio:1; padding:0; overflow:hidden; font-size:2rem; background:var(--flaeche); }
+.memory img { height:100%; aspect-ratio:1; border-radius:0; }

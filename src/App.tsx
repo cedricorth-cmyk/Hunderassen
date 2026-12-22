@@ -14,6 +14,10 @@ import Quiz from './pages/Quiz';
 import Quellen from './pages/Quellen';
 import NotFound from './pages/NotFound';
 import Ratgeber from './pages/Ratgeber';
+import Hundealter from './pages/Hundealter';
+import Kosten from './pages/Kosten';
+import Namen from './pages/Namen';
+import Kinder from './pages/Kinder';
 import { ratgeber } from './data/ratgeber';
 
 const nav: [string, string][] = [
@@ -25,10 +29,14 @@ const nav: [string, string][] = [
   ['/test-typ', 'Welcher Hund bist du?'],
   ['/test-passend', 'Welcher passt zu dir?'],
   ['/quiz', 'Quiz'],
+  ['/namen', 'Hundenamen'],
+  ['/kinder', 'Kinder-Ecke'],
   ['/erster-hund', 'Der erste Hund'],
   ['/tierschutz', 'Mischlinge und Tierschutz'],
   ['/erste-hilfe', 'Erste Hilfe'],
   ['/futter', 'Giftiges Futter'],
+  ['/hundealter', 'Hundealter'],
+  ['/kosten', 'Kosten'],
 ];
 
 export default function App() {
@@ -92,6 +100,10 @@ export default function App() {
           {ratgeber.map((r) => (
             <Route key={r.pfad} path={r.pfad} element={<Ratgeber key={r.pfad} seite={r} />} />
           ))}
+          <Route path="/hundealter" element={<Hundealter />} />
+          <Route path="/kosten" element={<Kosten />} />
+          <Route path="/namen" element={<Namen />} />
+          <Route path="/kinder" element={<Kinder />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

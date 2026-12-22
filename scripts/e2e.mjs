@@ -11,7 +11,7 @@ const fehler = [];
 const pruefe = (bedingung, text) => bedingung || fehler.push(text);
 mkdirSync('screenshots', { recursive: true });
 
-const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'erster-hund', 'tierschutz', 'erste-hilfe',  'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
+const seiten = ['', 'rassen', 'geschichte', 'test-typ', 'test-passend', 'vergleich?r1=beagle&r2=mops&r3=collie', 'favoriten', 'futter', 'erster-hund', 'tierschutz', 'erste-hilfe', 'hundealter', 'kosten', 'namen', 'kinder',  'quiz', 'quellen', 'gibt-es-nicht', ...breeds.map((b) => `rassen/${b.id}`)];
 const browser = await chromium.launch();
 
 for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desktop', { width: 1280, height: 900 }]]) {
@@ -93,6 +93,34 @@ for (const [geraet, viewport] of [['handy', { width: 360, height: 800 }], ['desk
       await page.getByRole('link', { name: 'Quiz' }).click();
       await page.getByRole('link', { name: 'Quiz' }).waitFor({ state: 'hidden', timeout: 3000 }).catch(() => fehler.push(`${wo()} Menü bleibt offen`));
     }
+    // Neue Werkzeuge
+    await geh('hundealter');
+    await page.getByRole('spinbutton').fill('4');
+    pruefe(await page.getByText('etwa 53 Menschenjahren').isVisible(), `${wo()} Hundealter falsch`);
+    await geh('kosten');
+    pruefe(await page.getByText(/17\.330/).isVisible(), `${wo()} Kosten falsch`);
+    await geh('namen');
+    await page.getByRole('button', { name: 'Namen vorschlagen' }).click();
+    const name = page.locator('.chips button').first();
+    const text = (await name.innerText()).slice(2);
+    await name.click();
+    await page.reload();
+    await page.getByRole('button', { name: `♥ ${text}` }).waitFor({ timeout: 3000 }).catch(() => fehler.push(`${wo()} Namensfavorit fehlt`));
+    await geh('kinder');
+    // Memory vollständig lösen: erst alle Karten ansehen, dann Paare anklicken.
+    const karten = page.locator('.memory button');
+    const bilder = [];
+    for (let i = 0; i < (await karten.count()); i += 2) {
+      for (const k of [i, i + 1]) {
+        await karten.nth(k).click();
+        bilder[k] = await karten.nth(k).getAttribute('aria-label').then((l) => l.split(': ')[1]);
+      }
+      await page.waitForTimeout(1300);
+    }
+    for (const rasse of new Set(bilder)) {
+      for (const [k, r] of bilder.entries()) if (r === rasse && (await karten.nth(k).getAttribute('aria-label')).includes('verdeckt')) await karten.nth(k).click();
+    }
+    await page.getByText(/Geschafft in/).waitFor({ timeout: 3000 }).catch(() => fehler.push(`${wo()} Memory nicht lösbar`));
     const vorher = await page.evaluate(() => document.documentElement.dataset.theme);
     await page.getByRole('button', { name: /Hell|Dunkel/ }).click();
     pruefe(vorher !== (await page.evaluate(() => document.documentElement.dataset.theme)), `${wo()} Farbmodus wechselt nicht`);
