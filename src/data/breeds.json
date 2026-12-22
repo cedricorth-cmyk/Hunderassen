@@ -1152,7 +1152,12 @@
    "titel": "Jack Russell Terrier",
    "url": "https://de.wikipedia.org/w/index.php?oldid=256692054"
   },
-  "bild": null
+  "bild": {
+   "author": "Alephalpha",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:08115455_JRT_braun_glatt.jpg"
+  }
  },
  {
   "id": "west-highland-white-terrier",
@@ -1193,7 +1198,12 @@
    "titel": "West Highland White Terrier",
    "url": "https://de.wikipedia.org/w/index.php?oldid=261245078"
   },
-  "bild": null
+  "bild": {
+   "author": "Christopher Walker from Krakow, Poland",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Krakow.jpg"
+  }
  },
  {
   "id": "english-cocker-spaniel",
@@ -1237,7 +1247,12 @@
    "titel": "English Cocker Spaniel",
    "url": "https://de.wikipedia.org/w/index.php?oldid=269758689"
   },
-  "bild": null
+  "bild": {
+   "author": "Gergely Vass",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:EnglishCockerSpaniel_simon.jpg"
+  }
  },
  {
   "id": "dalmatiner",
@@ -1280,7 +1295,12 @@
    "titel": "Dalmatiner",
    "url": "https://de.wikipedia.org/w/index.php?oldid=271916203"
   },
-  "bild": null
+  "bild": {
+   "author": "Le dalmatien",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Prunella_Fitzgerald_de_Puech_Barrayre.jpg"
+  }
  },
  {
   "id": "neufundlaender",
@@ -1325,7 +1345,12 @@
    "titel": "Neufundländer",
    "url": "https://de.wikipedia.org/w/index.php?oldid=262408215"
   },
-  "bild": null
+  "bild": {
+   "author": "Heidi Mueller",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Bearb_josh04_07.JPG"
+  }
  },
  {
   "id": "bernhardiner",
@@ -1370,7 +1395,12 @@
    "titel": "Bernhardiner",
    "url": "https://de.wikipedia.org/w/index.php?oldid=263184480"
   },
-  "bild": null
+  "bild": {
+   "author": "Cassie J",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:St_Bernard_Dog_001.jpg"
+  }
  },
  {
   "id": "whippet",
@@ -1453,7 +1483,12 @@
    "titel": "Kurzhaariger Ungarischer Vorstehhund",
    "url": "https://de.wikipedia.org/w/index.php?oldid=266347916"
   },
-  "bild": null
+  "bild": {
+   "author": "Steffen HeinzCaronna",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vizsla_Dorl.JPG"
+  }
  },
  {
   "id": "weimaraner",
@@ -1495,7 +1530,12 @@
    "titel": "Weimaraner",
    "url": "https://de.wikipedia.org/w/index.php?oldid=270792368"
   },
-  "bild": null
+  "bild": {
+   "author": "Rufus46",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Weimaraner_Freika-2.jpg"
+  }
  },
  {
   "id": "samojede",
@@ -1538,7 +1578,12 @@
    "titel": "Samojede (Hunderasse)",
    "url": "https://de.wikipedia.org/w/index.php?oldid=273008522"
   },
-  "bild": null
+  "bild": {
+   "author": "Dllu",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Samoyed_dog_two_year_old_female_dllu.jpg"
+  }
  },
  {
   "id": "welsh-corgi-pembroke",
@@ -1579,7 +1624,12 @@
    "titel": "Welsh Corgi Pembroke",
    "url": "https://de.wikipedia.org/w/index.php?oldid=272094844"
   },
-  "bild": null
+  "bild": {
+   "author": "Pmuths1956",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Welchcorgipembroke.JPG"
+  }
  },
  {
   "id": "collie",
@@ -1660,7 +1710,12 @@
    "titel": "Irish Red Setter",
    "url": "https://de.wikipedia.org/w/index.php?oldid=249928716"
   },
-  "bild": null
+  "bild": {
+   "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)\n\nPublicada por/Publish by:  Luis Miguel Bugallo Sánchez",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Can_Setter_dog_GFDL.jpg"
+  }
  },
  {
   "id": "rhodesian-ridgeback",
@@ -1701,7 +1756,12 @@
    "titel": "Rhodesian Ridgeback",
    "url": "https://de.wikipedia.org/w/index.php?oldid=269717728"
   },
-  "bild": null
+  "bild": {
+   "author": "Vulkano12",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Akani_Stehbild.JPG"
+  }
  },
  {
   "id": "sheltie",
@@ -1744,7 +1804,12 @@
    "titel": "Shetland Sheepdog",
    "url": "https://de.wikipedia.org/w/index.php?oldid=271260460"
   },
-  "bild": null
+  "bild": {
+   "author": "Alicepearsons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sheltie_Isle_of_Mull.jpg"
+  }
  },
  {
   "id": "bearded-collie",
@@ -1789,7 +1854,12 @@
    "titel": "Bearded Collie",
    "url": "https://de.wikipedia.org/w/index.php?oldid=270701369"
   },
-  "bild": null
+  "bild": {
+   "author": "marbla123",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bearded_Collie.jpg"
+  }
  },
  {
   "id": "flat-coated-retriever",
@@ -1829,7 +1899,12 @@
    "titel": "Flat Coated Retriever",
    "url": "https://de.wikipedia.org/w/index.php?oldid=260554849"
   },
-  "bild": null
+  "bild": {
+   "author": "Fesoj-wr",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flat_Coated_Retriever.jpg"
+  }
  },
  {
   "id": "boston-terrier",
@@ -1871,7 +1946,12 @@
    "titel": "Boston Terrier",
    "url": "https://de.wikipedia.org/w/index.php?oldid=269462039"
   },
-  "bild": null
+  "bild": {
+   "author": "The original uploader was Elf at English Wikipedia.",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:BostonTerrierBrindleStand_w.jpg"
+  }
  },
  {
   "id": "bichon-frise",
@@ -1911,7 +1991,12 @@
    "titel": "Bichon Frisé",
    "url": "https://de.wikipedia.org/w/index.php?oldid=263747178"
   },
-  "bild": null
+  "bild": {
+   "author": "Heike Andres",
+   "license": "CC BY-SA 3.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+  }
  },
  {
   "id": "pekingese",
