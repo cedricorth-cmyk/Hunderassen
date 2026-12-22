@@ -529,7 +529,12 @@
    "titel": "Berner Sennenhund",
    "url": "https://de.wikipedia.org/w/index.php?oldid=268778401"
   },
-  "bild": null
+  "bild": {
+   "author": "Pleple2000",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wystawa_Rybnik_02.10.2011_berne%C5%84ski_pies_pasterski_3pl.jpg"
+  }
  },
  {
   "id": "deutscher-boxer",
@@ -573,7 +578,12 @@
    "titel": "Deutscher Boxer",
    "url": "https://de.wikipedia.org/w/index.php?oldid=261608492"
   },
-  "bild": null
+  "bild": {
+   "author": "Mood210",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
+  }
  },
  {
   "id": "deutsche-dogge",
@@ -619,7 +629,13 @@
    "titel": "Deutsche Dogge",
    "url": "https://de.wikipedia.org/w/index.php?oldid=270930243"
   },
-  "bild": null
+  "bild": {
+   "author": "The original uploader was Sannse at English Wikipedia.",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Dane_600.jpg"
+  },
+  "fokus": "50% 0%"
  },
  {
   "id": "dobermann",
@@ -662,7 +678,12 @@
    "titel": "Dobermann",
    "url": "https://de.wikipedia.org/w/index.php?oldid=267055639"
   },
-  "bild": null
+  "bild": {
+   "author": "Felill",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jean_Dark_Sn%C3%B6_of_Sweden.jpg"
+  }
  },
  {
   "id": "rottweiler",
@@ -705,7 +726,12 @@
    "titel": "Rottweiler",
    "url": "https://de.wikipedia.org/w/index.php?oldid=266942928"
   },
-  "bild": null
+  "bild": {
+   "author": "siehe Commons-Seite",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Rottweiler.jpg"
+  }
  },
  {
   "id": "siberian-husky",
@@ -747,7 +773,12 @@
    "titel": "Siberian Husky",
    "url": "https://de.wikipedia.org/w/index.php?oldid=271286778"
   },
-  "bild": null
+  "bild": {
+   "author": "Joern Hauke Jörn Hauke",
+   "license": "CC BY-SA 3.0 de",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Siberianhuskyn.JPG"
+  }
  },
  {
   "id": "akita",
@@ -788,7 +819,12 @@
    "titel": "Akita (Hunderasse)",
    "url": "https://de.wikipedia.org/w/index.php?oldid=272726083"
   },
-  "bild": null
+  "bild": {
+   "author": "Azurfrog",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_Akita_Inu.jpg"
+  }
  },
  {
   "id": "shiba",
@@ -829,7 +865,12 @@
    "titel": "Shiba",
    "url": "https://de.wikipedia.org/w/index.php?oldid=271387860"
   },
-  "bild": null
+  "bild": {
+   "author": "Wesl90",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Taro_(black_and_tan,_reu)_-_Chiko_(rood,_reu)_-_Ichigo_(rood,_teef).jpg"
+  }
  },
  {
   "id": "cavalier-king-charles-spaniel",
@@ -872,7 +913,12 @@
    "titel": "Cavalier King Charles Spaniel",
    "url": "https://de.wikipedia.org/w/index.php?oldid=270792308"
   },
-  "bild": null
+  "bild": {
+   "author": "Andreweatock",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"
+  }
  },
  {
   "id": "havaneser",
@@ -912,7 +958,12 @@
    "titel": "Havaneser",
    "url": "https://de.wikipedia.org/w/index.php?oldid=256400912"
   },
-  "bild": null
+  "bild": {
+   "author": "Szabozs",
+   "license": "Public domain",
+   "licenseUrl": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Bichon_Havanese_Yoyo.png"
+  }
  },
  {
   "id": "malteser",
@@ -955,7 +1006,12 @@
    "titel": "Malteser (Hunderasse)",
    "url": "https://de.wikipedia.org/w/index.php?oldid=270718045"
   },
-  "bild": null
+  "bild": {
+   "author": "SheltieBoy",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:01_AKC_Maltese_Dog_Show_2013.jpg"
+  }
  },
  {
   "id": "mops",
@@ -999,7 +1055,12 @@
    "titel": "Mops",
    "url": "https://de.wikipedia.org/w/index.php?oldid=273009083"
   },
-  "bild": null
+  "bild": {
+   "author": "Renexist",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Neo_The_Chosen_Pug.jpg"
+  }
  },
  {
   "id": "yorkshire-terrier",
@@ -1042,7 +1103,12 @@
    "titel": "Yorkshire Terrier",
    "url": "https://de.wikipedia.org/w/index.php?oldid=273094471"
   },
-  "bild": null
+  "bild": {
+   "author": "Pelz",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Filou_DSC01224_ji.jpg"
+  }
  },
  {
   "id": "jack-russell-terrier",
