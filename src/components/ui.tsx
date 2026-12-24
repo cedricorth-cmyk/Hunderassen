@@ -6,7 +6,8 @@ export function Bild({ rasse, verdeckt = false, nachweis = false }: { rasse: Bre
   const b = rasse.bild;
   return (
     <figure>
-      <img src={bildUrl(rasse)} alt={verdeckt ? 'Gesuchte Hunderasse' : b ? rasse.name : `Platzhalter für ${rasse.name}`} width="800" height="600" loading="lazy" style={{ objectPosition: rasse.fokus }} />
+      <img src={bildUrl(rasse)} alt={verdeckt ? 'Gesuchte Hunderasse' : b ? rasse.name : `Zeichnung: ${rasse.name}`} width="800" height="600" loading="lazy" style={{ objectPosition: rasse.fokus }} />
+      {!b && !verdeckt && <figcaption>Eigene Zeichnung, kein Foto</figcaption>}
       {nachweis && b && (
         <figcaption>
           Foto: {b.author} · {b.licenseUrl ? <a href={b.licenseUrl}>{b.license}</a> : b.license} · <a href={b.source}>Wikimedia Commons</a> (verkleinert)

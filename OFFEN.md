@@ -1,7 +1,7 @@
 # Offen
 
-## Fotos werden noch nachgeladen
-Wikimedia erlaubt aus der Bauumgebung nur wenige Downloads je 10 Minuten. Rassen ohne Foto zeigen den Platzhalter. Stand und Quellen der fehlenden Bilder: `scripts/bilder-offen.json`. Nachladen: `python3 scripts/fetch_bilder.py --warten`.
+## 20 Fotos fehlen
+40 von 60 Rassen haben ein Foto. Die anderen 20 zeigen eine eigene, vereinfachte Zeichnung (`public/images/zeichnungen/`), sichtbar als „kein Foto“ gekennzeichnet; sie ist keine Darstellung des Rassestandards. Wikimedia und Openverse haben Abrufe aus der Bauumgebung mit HTTP 429 abgelehnt. Nachladen: `python3 scripts/fetch_bilder.py --warten`, danach jedes Foto ansehen; ein Foto ersetzt die Zeichnung automatisch.
 
 ## Nicht fachlich geprüft
 - Bewertungspunkte, Vorlieben, Pflege, Bewegung und die Logik beider Tests sind Einschätzungen, keine geprüften Fakten.

@@ -15,7 +15,7 @@
 - [x] Abschlussprüfung und Pull Request
 
 ## Ausbau
-- [ ] Block 1: alle Fotos (lädt nach, siehe OFFEN.md), Zuschnitt
+- [ ] Block 1: alle Fotos (40 von 60, siehe OFFEN.md), Zuschnitt
 - [x] Block 2: 60 Rassen, Mischlinge und Tierschutz, Der erste Hund, Erste Hilfe
 - [x] Block 3: Hundealter, Kosten, Namen, Kinder-Ecke
 - [x] Block 4: installierbar/offline, gruppiertes Menü, Suche
