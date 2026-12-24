@@ -28,7 +28,7 @@ export default function Quellen() {
                 · Foto von {b.bild.author}, {b.bild.licenseUrl ? <a href={b.bild.licenseUrl}>{b.bild.license}</a> : b.bild.license}, <a href={b.bild.source}>Wikimedia Commons</a> (verkleinert)
               </>
             ) : (
-              ' · eigener Platzhalter statt Foto'
+              ' · eigene Zeichnung statt Foto'
             )}
           </li>
         ))}

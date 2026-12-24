@@ -22,6 +22,7 @@ describe('Daten', () => {
     if (b.id === 'hovawart') expect(b.lebenserwartung.median).toBeNull();
     else expect(b.lebenserwartung.median).toBeGreaterThan(5);
     expect(b.quelle.url).toMatch(/^https:\/\/de\.wikipedia\.org\/w\/index\.php\?oldid=\d+$/);
+    if (!b.bild) expect(existsSync(`public/images/zeichnungen/${b.id}.svg`), b.id).toBe(true);
     if (b.bild) {
       expect(b.bild.license).toMatch(/^(CC0|CC BY|Public domain)/);
       expect(b.bild.author.length).toBeGreaterThan(0);

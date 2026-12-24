@@ -42,7 +42,8 @@ export const werteText: Record<Wert, string> = {
   wachsamkeit: 'Wachsamkeit',
 };
 
-export const bildUrl = (b: Breed) => `./images/${b.bild ? `${b.id}.webp` : 'platzhalter.svg'}`;
+/** Foto, sonst eigene Zeichnung */
+export const bildUrl = (b: Breed) => `./images/${b.bild ? `${b.id}.webp` : `zeichnungen/${b.id}.svg`}`;
 
 export const lebensText = (b: Breed) =>
   b.lebenserwartung.median === null
